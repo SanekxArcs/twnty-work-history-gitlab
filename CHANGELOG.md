@@ -1,1 +1,2 @@
 - [Client-A/client-a-main-site] feat: disable zoom in on mobile/tablet for product picture TASK-14063 (da1ca24a)
+- [Client-A/client-a-main-site] feat: disable zoom in on mobile/tablet for product picture TASK-14063 (e649ffcf)
