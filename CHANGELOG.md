@@ -4,3 +4,4 @@
 - [Client-A/client-a-main-site] Merge branch 'feature/contact_page_benefits_full_width_bg_TASK-137 (84c44afe)
 - [Client-A/client-a-main-site] x (5e261893)
 - [Client-A/client-a-main-site] fix (b478f7cd)
+- [Client-A/client-a-main-site] feat:apply full-width white background TASK-13729 (f15afb5e)
