@@ -5,3 +5,4 @@
 - [Client-A/client-a-main-site] x (5e261893)
 - [Client-A/client-a-main-site] fix (b478f7cd)
 - [Client-A/client-a-main-site] feat:apply full-width white background TASK-13729 (f15afb5e)
+- [Client-A/client-a-main-site] feat: apply full-width white background and cleanup styles TASK-13729 (fbe49fff)
