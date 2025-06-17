@@ -8,3 +8,4 @@
 - [Client-A/client-a-main-site] feat: apply full-width white background and cleanup styles TASK-13729 (fbe49fff)
 - [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (aa6092d4)
 - [Client-A/client-a-main-site] feat: apply full-width white background and cleanup styles TASK-13729 (fdae3644)
+- [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (d9e81183)
