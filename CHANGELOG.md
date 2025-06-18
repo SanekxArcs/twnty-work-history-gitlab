@@ -10,3 +10,4 @@
 - [Client-A/client-a-main-site] feat: apply full-width white background and cleanup styles TASK-13729 (fdae3644)
 - [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (d9e81183)
 - [Client-A/client-a-main-site] fix: disable button when checkbox is unchecked TASK-14134 (182d3e10)
+- [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (7da178ac)
