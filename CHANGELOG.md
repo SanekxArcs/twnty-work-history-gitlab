@@ -16,3 +16,4 @@
 - [Client-A/client-a-main-site] fix: disable button when checkbox is unchecked TASK-14134 (117aff9e)
 - [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (58ffed92)
 - [Client-A/client-a-main-site] fix: align technical details content lines TASK-14108 (669ac25c)
+- [Client-A/client-a-main-site] fix: align technical details content lines TASK-14108 (06ab4875)
