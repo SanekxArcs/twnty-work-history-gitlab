@@ -17,3 +17,4 @@
 - [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (58ffed92)
 - [Client-A/client-a-main-site] fix: align technical details content lines TASK-14108 (669ac25c)
 - [Client-A/client-a-main-site] fix: align technical details content lines TASK-14108 (06ab4875)
+- [Client-A/client-a-main-site] hotfix: adjust speicher dropdown items TASK-14184 (b788dd69)
