@@ -15,3 +15,4 @@
 - [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (1fd5ad64)
 - [Client-A/client-a-main-site] fix: disable button when checkbox is unchecked TASK-14134 (117aff9e)
 - [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (58ffed92)
+- [Client-A/client-a-main-site] fix: align technical details content lines TASK-14108 (669ac25c)
