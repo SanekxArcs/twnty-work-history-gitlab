@@ -13,3 +13,4 @@
 - [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (7da178ac)
 - [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (696815b9)
 - [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (1fd5ad64)
+- [Client-A/client-a-main-site] fix: disable button when checkbox is unchecked TASK-14134 (117aff9e)
