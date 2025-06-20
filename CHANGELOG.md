@@ -19,3 +19,4 @@
 - [Client-A/client-a-main-site] fix: align technical details content lines TASK-14108 (06ab4875)
 - [Client-A/client-a-main-site] hotfix: adjust speicher dropdown items TASK-14184 (b788dd69)
 - [Client-A/client-a-main-site] feat: adjust speicher dropdown items TASK-14184 (9cf5f2ff)
+- [Client-A/client-a-main-site] feat: adjust speicher dropdown items TASK-14184 (9d0e1da2)
