@@ -32,3 +32,4 @@
 - [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (f2f1e10d)
 - [Client-A/client-a-main-site] fix: align technical details content lines TASK-14108 (d98be01c)
 - [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (7ebb8c12)
+- [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (eaca7d28)
