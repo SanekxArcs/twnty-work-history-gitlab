@@ -22,3 +22,4 @@
 - [Client-A/client-a-main-site] feat: adjust speicher dropdown items TASK-14184 (9d0e1da2)
 - [Client-A/client-a-main-site] feat: adjust speicher dropdown items TASK-14184 (cce82c95)
 - [Client-A/client-a-main-site] fix: disable button when checkbox is unchecked TASK-14134 (48350d2e)
+- [Client-A/client-a-main-site] fix: disable button when checkbox is unchecked TASK-14134 (de8426cb)
