@@ -23,3 +23,4 @@
 - [Client-A/client-a-main-site] feat: adjust speicher dropdown items TASK-14184 (cce82c95)
 - [Client-A/client-a-main-site] fix: disable button when checkbox is unchecked TASK-14134 (48350d2e)
 - [Client-A/client-a-main-site] fix: disable button when checkbox is unchecked TASK-14134 (de8426cb)
+- [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (72e2d6b2)
