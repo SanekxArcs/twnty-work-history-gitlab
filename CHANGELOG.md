@@ -30,3 +30,4 @@
 - [Client-A/client-a-main-site] fix: disable button when checkbox is unchecked TASK-14134 (c19773b5)
 - [Client-A/client-a-main-site] feat: ensure bestseller stays active TASK-14173 (c067a814)
 - [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (f2f1e10d)
+- [Client-A/client-a-main-site] fix: align technical details content lines TASK-14108 (d98be01c)
