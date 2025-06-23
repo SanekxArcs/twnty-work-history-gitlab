@@ -35,3 +35,4 @@
 - [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (eaca7d28)
 - [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (81d3040c)
 - [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (d84c7ca0)
+- [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (c9d5a02c)
