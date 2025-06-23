@@ -33,3 +33,4 @@
 - [Client-A/client-a-main-site] fix: align technical details content lines TASK-14108 (d98be01c)
 - [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (7ebb8c12)
 - [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (eaca7d28)
+- [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (81d3040c)
