@@ -42,3 +42,4 @@
 - [Client-A/client-a-main-site] fix: adjust popup height to content size TASK-14046 TASK-14046 (596157fc)
 - [Client-A/client-a-main-site] fix: disable button when checkbox is unchecked TASK-14134 (3c24baeb)
 - [Client-A/client-a-main-site] fix: adjust popup height to content size TASK-14046 TASK-14046 (4abfbabc)
+- [Client-A/client-a-main-site] feat: adjust cart and checkout design TASK-14191 TASK-14191 (81ad6058)
