@@ -39,3 +39,4 @@
 - [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (d0ce41da)
 - [Client-A/client-a-main-site] fix: adjust popup height to content size TASK-14046 TASK-14046 (0d031ac6)
 - [Client-A/client-a-main-site] fix: adjust popup height to content size TASK-14046 TASK-14046 (8daf40ba)
+- [Client-A/client-a-main-site] fix: adjust popup height to content size TASK-14046 TASK-14046 (596157fc)
