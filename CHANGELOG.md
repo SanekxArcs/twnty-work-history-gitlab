@@ -52,3 +52,4 @@
 - [Client-A/client-a-main-site] feat: adjust cart and checkout design TASK-14191 (9a99a84b)
 - [Client-A/client-a-main-site] feat: adjust button titles TASK-14203 (4b3c4cfd)
 - [Client-A/client-a-main-site] feat: adjust title to h1 TASK-14207 (c06a8fa5)
+- [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (1d710be8)
