@@ -47,3 +47,4 @@
 - [Client-A/client-a-main-site] feat: adjust cart and checkout design TASK-14191 (b79b74a8)
 - [Client-A/client-a-main-site] feat: adjust cart and checkout design TASK-14191 (5647f4fc)
 - [Client-A/client-a-main-site] feat: adjust cart and checkout design TASK-14191 (d0956517)
+- [Client-A/client-a-main-site] feat: adjust cart and checkout design TASK-14191 (a07d1b80)
