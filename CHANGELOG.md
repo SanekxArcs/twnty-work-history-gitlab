@@ -56,3 +56,4 @@
 - [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (c19a85de)
 - [Client-A/client-a-main-site] fix: adjust popup height to content size TASK-14046 (7e5e975d)
 - [Client-A/client-a-main-site] fix merge conflict (fcd10315)
+- [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (57a8907b)
