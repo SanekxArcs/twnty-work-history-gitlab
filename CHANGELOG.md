@@ -54,3 +54,4 @@
 - [Client-A/client-a-main-site] feat: adjust title to h1 TASK-14207 (c06a8fa5)
 - [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (1d710be8)
 - [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (c19a85de)
+- [Client-A/client-a-main-site] fix: adjust popup height to content size TASK-14046 (7e5e975d)
