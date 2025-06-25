@@ -58,3 +58,4 @@
 - [Client-A/client-a-main-site] fix merge conflict (fcd10315)
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (57a8907b)
 - [Client-A/client-a-main-site] feature/video_popup_size_fix_TASK-14120 (7d4600cd)
+- [Client-A/client-a-main-site] feature/video_popup_size_fix_TASK-14120 (6f0d25a4)
