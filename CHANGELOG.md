@@ -65,3 +65,4 @@
 - [Client-A/client-a-main-site] feat: adjust back in stock headline for fox storage TASK-14214 (35b96afc)
 - [Client-A/client-a-main-site] fix merge conflict (896c0a8c)
 - [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (ba2ac7e6)
+- [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (9a6fe800)
