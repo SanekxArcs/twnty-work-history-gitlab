@@ -60,3 +60,4 @@
 - [Client-A/client-a-main-site] feature/video_popup_size_fix_TASK-14120 (7d4600cd)
 - [Client-A/client-a-main-site] feature/video_popup_size_fix_TASK-14120 (6f0d25a4)
 - [Client-A/client-a-main-site] feature/video_popup_size_fix_TASK-14120 (b6bc8228)
+- [Client-A/client-a-main-site] feature/video_popup_size_fix_TASK-14120 (4803f040)
