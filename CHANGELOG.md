@@ -63,3 +63,4 @@
 - [Client-A/client-a-main-site] feature/video_popup_size_fix_TASK-14120 (4803f040)
 - [Client-A/client-a-main-site] feature/video_popup_size_fix_TASK-14120 (b843ca93)
 - [Client-A/client-a-main-site] feat: adjust back in stock headline for fox storage TASK-14214 (35b96afc)
+- [Client-A/client-a-main-site] fix merge conflict (896c0a8c)
