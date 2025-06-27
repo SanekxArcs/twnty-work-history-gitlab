@@ -74,3 +74,4 @@
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/product_image_popup_fix_TASK- (dce991b3)
 - [Client-A/client-a-main-site] Merge branch 'feature/product_image_popup_fix_TASK-13655' of gitla (2628a00a)
 - [Client-A/client-a-main-site] Merge branch 'feature/product_image_popup_fix_TASK-13655' of gitla (0ec174b2)
+- [Client-A/client-a-main-site] Merge branch 'feature/product_image_popup_fix_TASK-13655' of gitla (7dd53872)
