@@ -66,3 +66,4 @@
 - [Client-A/client-a-main-site] fix merge conflict (896c0a8c)
 - [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (ba2ac7e6)
 - [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (9a6fe800)
+- [Client-A/client-a-main-site] Merge branch 'feature/popup_height-size_TASK-14046' into 'develop' (338b90b0)
