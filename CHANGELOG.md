@@ -76,3 +76,4 @@
 - [Client-A/client-a-main-site] Merge branch 'feature/product_image_popup_fix_TASK-13655' of gitla (0ec174b2)
 - [Client-A/client-a-main-site] Merge branch 'feature/product_image_popup_fix_TASK-13655' of gitla (7dd53872)
 - [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (827648c2)
+- [Client-A/client-a-main-site] feat: adjust speicher menu items TASK-14224 (067f5236)
