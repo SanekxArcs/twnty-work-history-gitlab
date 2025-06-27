@@ -72,3 +72,4 @@
 - [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (a192dbd1)
 - [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (91b82135)
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/product_image_popup_fix_TASK- (dce991b3)
+- [Client-A/client-a-main-site] Merge branch 'feature/product_image_popup_fix_TASK-13655' of gitla (2628a00a)
