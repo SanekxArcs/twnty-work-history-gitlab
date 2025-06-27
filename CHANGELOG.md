@@ -68,3 +68,4 @@
 - [Client-A/client-a-main-site] fix: resolve product image popup issues TASK-13655 (9a6fe800)
 - [Client-A/client-a-main-site] Merge branch 'feature/popup_height-size_TASK-14046' into 'develop' (338b90b0)
 - [Client-A/client-a-main-site] Merge branch 'feature/video_popup_size_fix_TASK-14120' into 'develop' (22366c34)
+- [Client-A/client-a-main-site] Merge branch 'feature/popup_height-size_TASK-14046' into 'develop' (71a0904c)
