@@ -88,3 +88,4 @@
 - [Client-A/client-a-main-site] Merge branch 'feature/video_popup_size_fix_TASK-14120' into 'develop' (e1df316e)
 - [Client-A/client-a-main-site] Merge branch 'feature/video_popup_size_fix_TASK-14120' into 'develop' (2ba9051c)
 - [Client-A/client-a-main-site] Merge branch 'feature/video_popup_size_fix_TASK-14120' into 'develop' (bfeecaed)
+- [Client-A/client-a-main-site] Merge branch 'feature/video_popup_size_fix_TASK-14120' into 'develop' (42d36172)
