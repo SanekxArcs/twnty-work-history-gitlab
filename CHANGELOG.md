@@ -84,3 +84,4 @@
 - [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (93d58e63)
 - [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (30fb4b84)
 - [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (af3450b5)
+- [Client-A/client-a-main-site] Merge branch 'feature/video_popup_size_fix_TASK-14120' into 'develop' (e568b08c)
