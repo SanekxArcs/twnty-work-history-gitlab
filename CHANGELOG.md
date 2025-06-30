@@ -82,3 +82,4 @@
 - [Client-A/client-a-main-site] feat: adjust speicher menu items TASK-14224 (16aa6f82)
 - [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (d0747888)
 - [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (93d58e63)
+- [Client-A/client-a-main-site] feat: make speicher card fully clickable when selected TASK-14188 (30fb4b84)
