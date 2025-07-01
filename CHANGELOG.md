@@ -96,3 +96,4 @@
 - [Client-A/client-a-main-site] feat: adjust ratepay link design TASK-13886 (c4d707ba)
 - [Client-A/client-a-main-site] Merge branch 'feature/product_image_popup_fix_TASK-13655' of gitla (8ec9b0ae)
 - [Client-A/client-a-main-site] feat: adjust ratepay link design TASK-13886 (b946771a)
+- [Client-A/client-a-main-site] feat: improve youtube thumbnails quality TASK-14212 (2e6094a6)
