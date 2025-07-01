@@ -93,3 +93,4 @@
 - [Client-A/client-a-main-site] Merge branch 'feature/video_popup_size_fix_TASK-14120' into 'develop' (306e6498)
 - [Client-A/client-a-main-site] feat: adjust ratepay link design TASK-13886 (37e6408f)
 - [Client-A/client-a-main-site] feat: adjust ratepay link design TASK-13886 (44f5936c)
+- [Client-A/client-a-main-site] feat: adjust ratepay link design TASK-13886 (c4d707ba)
