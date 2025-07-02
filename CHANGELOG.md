@@ -99,3 +99,4 @@
 - [Client-A/client-a-main-site] feat: improve youtube thumbnails quality TASK-14212 (2e6094a6)
 - [Client-A/client-a-main-site] feat: adjust ratepay link design TASK-13886 (7af0789d)
 - [Client-A/client-a-main-site] feat: adjust ratepay link design TASK-13886 (1b1aa55f)
+- [Client-A/client-a-main-site] Merge branch 'feature/video_popup_size_fix_TASK-14120' into 'develop' (7056072c)
