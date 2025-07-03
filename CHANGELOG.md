@@ -111,3 +111,4 @@
 - [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (ab453601)
 - [Client-A/client-a-main-site] feat: adjust ratepay link design TASK-13886 (76961fc8)
 - [Client-A/client-a-main-site] feat: adjust ratepay link design TASK-13886 (06340003)
+- [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (fa5ac691)
