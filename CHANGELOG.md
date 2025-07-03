@@ -106,3 +106,4 @@
 - [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (d1b11f8f)
 - [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (7dbe8165)
 - [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (2e52e099)
+- [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (b7b2b71f)
