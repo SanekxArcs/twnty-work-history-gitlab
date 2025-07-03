@@ -105,3 +105,4 @@
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/video_popup_size_fix_TASK-14120' (c4457c87)
 - [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (d1b11f8f)
 - [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (7dbe8165)
+- [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (2e52e099)
