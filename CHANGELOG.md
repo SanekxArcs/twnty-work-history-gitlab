@@ -112,3 +112,4 @@
 - [Client-A/client-a-main-site] feat: adjust ratepay link design TASK-13886 (76961fc8)
 - [Client-A/client-a-main-site] feat: adjust ratepay link design TASK-13886 (06340003)
 - [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (fa5ac691)
+- [Client-A/client-a-main-site] fix: correct product card styles TASK-13539 (2089f982)
