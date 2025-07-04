@@ -124,3 +124,4 @@
 - [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (ce787b24)
 - [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (fb7d2038)
 - [Client-A/client-a-main-site] feat: implement uniform add to cart button behavior TASK-13653 (f7990690)
+- [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/add_to_cart_button_uniform_#WD (328f2385)
