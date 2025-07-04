@@ -116,3 +116,4 @@
 - [Client-A/client-a-main-site] feat: fix newsletter popup jumping fields TASK-13689 (94679e4f)
 - [Client-A/client-a-main-site] feat: fix newsletter popup jumping fields TASK-13689 (0501db61)
 - [Client-A/client-a-main-site] fix: correct product card styles TASK-13539 (408acd50)
+- [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (8f8b430e)
