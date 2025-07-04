@@ -119,3 +119,4 @@
 - [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (8f8b430e)
 - [Client-A/client-a-main-site] feat: fix newsletter popup jumping fields TASK-13689 (657986a3)
 - [Client-A/client-a-main-site] fix: adjust popup spacing TASK-13412 (dcbe0318)
+- [Client-A/client-a-main-site] feat: fix newsletter popup jumping fields TASK-13689 (27dfdbb8)
