@@ -128,3 +128,4 @@
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/add_to_cart_button_uniform_#WD (d5d3bb43)
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/add_to_cart_button_uniform_#WD (977c1c42)
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/add_to_cart_button_uniform_#WD (3dfce41f)
+- [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/add_to_cart_button_uniform_#WD (2ce9c963)
