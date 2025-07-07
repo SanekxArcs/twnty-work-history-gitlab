@@ -131,3 +131,4 @@
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/add_to_cart_button_uniform_#WD (2ce9c963)
 - [Client-A/client-a-main-site] fix: ensure consistent product card sizes TASK-12937 (a1000818)
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/add_to_cart_button_uniform_#WD (0ae2a2e9)
+- [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/add_to_cart_button_uniform_#WD (38c8cb56)
