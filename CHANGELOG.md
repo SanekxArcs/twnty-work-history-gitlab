@@ -144,3 +144,4 @@
 - [Client-A/client-a-main-site] fix: set max-height, enable scroll, and standardize size TASK-14120 (49aa18a7)
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/add_to_cart_button_uniform_#WD (28034c2b)
 - [Client-A/client-a-main-site] fix: standardize close icon across popups TASK-14232 (71d64006)
+- [Client-A/client-a-main-site] fix: re-enable gallery popup after 'Esc' key press TASK-14247 (9a7a5b54)
