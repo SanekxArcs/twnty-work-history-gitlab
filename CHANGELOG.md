@@ -139,3 +139,4 @@
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/video_popup_size_fix_TASK-14120' (c2de8ecc)
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/video_popup_size_fix_TASK-14120' (5243c29b)
 - [Client-A/client-a-main-site] fix: set max-height, enable scroll, and standardize size TASK-14120 (ccf7e891)
+- [Client-A/client-a-main-site] fix: set max-height, enable scroll, and standardize size TASK-14120 (f6c03cb5)
