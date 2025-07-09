@@ -149,3 +149,4 @@
 - [Client-A/client-a-main-site] feat: auto shift hero icons to dark on mobile TASK-14237 (8cdeed16)
 - [Client-A/client-a-main-site] feat: auto shift hero icons to dark on mobile TASK-14237 (8abfdea0)
 - [Client-A/client-a-main-site] feat: hide installation service price for all services cost zero #W (764923f9)
+- [Client-A/client-a-main-site] feat: hide installation service price for all services cost zero #W (600047b4)
