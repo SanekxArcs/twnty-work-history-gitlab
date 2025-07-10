@@ -153,3 +153,4 @@
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (11b8e817)
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/add_to_cart_button_uniform_#WD (20d742c0)
 - [Client-A/client-a-main-site] feat: hide installation service price for all services cost zero #W (03990ca5)
+- [Client-A/client-a-main-site] feat: hide installation service price for all services cost zero #W (388e4c06)
