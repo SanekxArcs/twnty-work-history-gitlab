@@ -160,3 +160,4 @@
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/add_to_cart_button_uniform_#WD (0542af14)
 - [Client-A/client-a-main-site] feat: add einzelspeicher navigation item and rename existing items (cc379bd2)
 - [Client-A/client-a-main-site] feat: add einzelspeicher navigation item and rename existing items (dd92967e)
+- [Client-A/client-a-main-site] fix: set max-height, enable scroll, and standardize size TASK-14120 (bdf301e1)
