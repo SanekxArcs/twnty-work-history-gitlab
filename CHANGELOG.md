@@ -164,3 +164,4 @@
 - [Client-A/client-a-main-site] feat: apply new design to video page TASK-14263 (25ca03b8)
 - [Client-A/client-a-main-site] feat: add hero image logic for mobile on ID50 pages TASK-14302 (dd146340)
 - [Client-A/client-a-main-site] feat: add hero image logic for mobile on ID50 pages TASK-14302 (56defca5)
+- [Client-A/client-a-main-site] feat: apply new design to video page TASK-14263 (30db05c0)
