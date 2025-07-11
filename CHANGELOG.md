@@ -170,3 +170,4 @@
 - [Client-A/client-a-main-site] feat: add hero image logic for mobile on ID50 pages TASK-14302 (4efbf379)
 - [Client-A/client-a-main-site] feat: add hero image logic for mobile on ID50 pages TASK-14302 (99398134)
 - [Client-A/client-a-main-site] feat: restore bestseller icon in header menu TASK-14350 (57d2020e)
+- [Client-A/client-a-main-site] feat: restore bestseller icon in header menu TASK-14350 (99a74af4)
