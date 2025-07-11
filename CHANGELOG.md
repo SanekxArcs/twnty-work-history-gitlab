@@ -168,3 +168,4 @@
 - [Client-A/client-a-main-site] feat: add hero image logic for mobile on ID50 pages TASK-14302 (6405248a)
 - [Client-A/client-a-main-site] feat: add hero image logic for mobile on ID50 pages TASK-14302 (3c32a902)
 - [Client-A/client-a-main-site] feat: add hero image logic for mobile on ID50 pages TASK-14302 (4efbf379)
+- [Client-A/client-a-main-site] feat: add hero image logic for mobile on ID50 pages TASK-14302 (99398134)
