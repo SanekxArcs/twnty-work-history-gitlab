@@ -161,3 +161,4 @@
 - [Client-A/client-a-main-site] feat: add einzelspeicher navigation item and rename existing items (cc379bd2)
 - [Client-A/client-a-main-site] feat: add einzelspeicher navigation item and rename existing items (dd92967e)
 - [Client-A/client-a-main-site] fix: set max-height, enable scroll, and standardize size TASK-14120 (bdf301e1)
+- [Client-A/client-a-main-site] feat: apply new design to video page TASK-14263 (25ca03b8)
