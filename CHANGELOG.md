@@ -175,3 +175,4 @@
 - [Client-A/client-a-main-site] feat: restore bestseller icon in header menu TASK-14350 (3c36a3bc)
 - [Client-A/client-a-main-site] fix: set max-height, enable scroll, and standardize size TASK-14120 (a4377a6f)
 - [Client-A/client-a-main-site] feat: restore bestseller icon in header menu TASK-14350 (738b7856)
+- [Client-A/client-a-main-site] feat: restore bestseller icon in header menu TASK-14350 (028ab85c)
