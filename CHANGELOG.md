@@ -174,3 +174,4 @@
 - [Client-A/client-a-main-site] feat: apply new design to video page TASK-14263 (55a7f14c)
 - [Client-A/client-a-main-site] feat: restore bestseller icon in header menu TASK-14350 (3c36a3bc)
 - [Client-A/client-a-main-site] fix: set max-height, enable scroll, and standardize size TASK-14120 (a4377a6f)
+- [Client-A/client-a-main-site] feat: restore bestseller icon in header menu TASK-14350 (738b7856)
