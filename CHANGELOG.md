@@ -184,3 +184,4 @@
 - [Client-A/client-a-main-site] feat: apply new design to video page TASK-14263 (ab5d2487)
 - [Client-A/client-a-main-site] fix: set max-height, enable scroll, and standardize size TASK-14120 (a6e46097)
 - [Client-A/client-a-main-site] test : TASK-14046 TASK-14120 TASK-14263 (0d8a5b80)
+- [Client-A/client-a-main-site] test : TASK-14046 TASK-14120 TASK-14263 (83597132)
