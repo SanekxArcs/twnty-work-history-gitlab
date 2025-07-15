@@ -188,3 +188,4 @@
 - [Client-A/client-a-main-site] test : TASK-14046 TASK-14120 TASK-14263 (6344a613)
 - [Client-A/client-a-main-site] feat: enable h3 category product assignment TASK-14122 (4fbcf5ae)
 - [Client-A/client-a-main-site] feat: enable h3 category product assignment TASK-14122 (2d32e6be)
+- [Client-A/client-a-main-site] feat: enable h3 category product assignment TASK-14122 (e725fc5d)
