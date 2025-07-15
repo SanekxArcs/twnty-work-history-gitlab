@@ -191,3 +191,4 @@
 - [Client-A/client-a-main-site] feat: enable h3 category product assignment TASK-14122 (e725fc5d)
 - [Client-A/client-a-main-site] feat: enable h3 category product assignment TASK-14122 (408cb7d2)
 - [Client-A/client-a-main-site] Merge branch 'feature/cituro_booking_form_container_fix_TASK-14262 (c8486bb3)
+- [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/contact_page_benefits_full_wid (32fb11ec)
