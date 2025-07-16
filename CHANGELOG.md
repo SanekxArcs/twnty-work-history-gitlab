@@ -193,3 +193,4 @@
 - [Client-A/client-a-main-site] Merge branch 'feature/cituro_booking_form_container_fix_TASK-14262 (c8486bb3)
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/contact_page_benefits_full_wid (32fb11ec)
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/contact_page_benefits_full_wid (9441de75)
+- [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/contact_page_benefits_full_wid (7c20d5f4)
