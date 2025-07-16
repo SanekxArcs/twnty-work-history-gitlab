@@ -197,3 +197,4 @@
 - [Client-A/client-a-main-site] feat: adjust highlight for active link TASK-14236 (d89bb1e2)
 - [Client-A/client-a-main-site] feat: adjust highlight for active link TASK-14236 (9d3761a9)
 - [Client-A/client-a-main-site] feat: adjust highlight for active link TASK-14236 (99f969d1)
+- [Client-A/client-a-main-site] feat: implement Client-A solar bento grid power card variation TASK (fef190d2)
