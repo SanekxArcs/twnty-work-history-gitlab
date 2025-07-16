@@ -196,3 +196,4 @@
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/contact_page_benefits_full_wid (7c20d5f4)
 - [Client-A/client-a-main-site] feat: adjust highlight for active link TASK-14236 (d89bb1e2)
 - [Client-A/client-a-main-site] feat: adjust highlight for active link TASK-14236 (9d3761a9)
+- [Client-A/client-a-main-site] feat: adjust highlight for active link TASK-14236 (99f969d1)
