@@ -207,3 +207,4 @@
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/Client-A_solar_bento_grid_varia (ac8a73fa)
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (3c2157bb)
 - [Client-A/client-a-main-site] Merge branch 'feature/Client-A_solar_bento_grid_variation_TASK-1436 (1f8ec175)
+- [Client-A/client-a-main-site] fix: apply full-width background to contact blocks TASK-13729 (27ce7db3)
