@@ -209,3 +209,4 @@
 - [Client-A/client-a-main-site] Merge branch 'feature/Client-A_solar_bento_grid_variation_TASK-1436 (1f8ec175)
 - [Client-A/client-a-main-site] fix: apply full-width background to contact blocks TASK-13729 (27ce7db3)
 - [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (933b2281)
+- [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (fa634a67)
