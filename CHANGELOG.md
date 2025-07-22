@@ -221,3 +221,4 @@
 - [Client-B/client-b-site-2] feat: implement footer TASK-1226 (b419c703)
 - [Client-B/client-b-site-2] feat: features section TASK-1226 (c0af4fc1)
 - [Client-B/client-b-site-2] feat: add Ticker component (7f741d03)
+- [Client-B/client-b-site-2] feat: move ticker animation styles to globals.css (ff4fa281)
