@@ -220,3 +220,4 @@
 - [Client-B/client-b-site-2] Merge branch 'feature/footer-create_TASK-1226' of gitlab.agency (8162de7e)
 - [Client-B/client-b-site-2] feat: implement footer TASK-1226 (b419c703)
 - [Client-B/client-b-site-2] feat: features section TASK-1226 (c0af4fc1)
+- [Client-B/client-b-site-2] feat: add Ticker component (7f741d03)
