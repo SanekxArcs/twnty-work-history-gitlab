@@ -218,3 +218,4 @@
 - [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (d733f437)
 - [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (b3c8887a)
 - [Client-B/client-b-site-2] Merge branch 'feature/footer-create_TASK-1226' of gitlab.agency (8162de7e)
+- [Client-B/client-b-site-2] feat: implement footer TASK-1226 (b419c703)
