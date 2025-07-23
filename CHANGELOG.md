@@ -222,3 +222,4 @@
 - [Client-B/client-b-site-2] feat: features section TASK-1226 (c0af4fc1)
 - [Client-B/client-b-site-2] feat: add Ticker component (7f741d03)
 - [Client-B/client-b-site-2] feat: move ticker animation styles to globals.css (ff4fa281)
+- [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (6c04e604)
