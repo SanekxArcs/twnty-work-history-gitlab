@@ -224,3 +224,4 @@
 - [Client-B/client-b-site-2] feat: move ticker animation styles to globals.css (ff4fa281)
 - [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (6c04e604)
 - [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (0f6761d1)
+- [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (fb99b816)
