@@ -226,3 +226,4 @@
 - [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (0f6761d1)
 - [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (fb99b816)
 - [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (e72f85d7)
+- [Client-B/client-b-site-2] feat: slider (74b68932)
