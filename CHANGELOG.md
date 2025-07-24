@@ -229,3 +229,4 @@
 - [Client-B/client-b-site-2] feat: slider (74b68932)
 - [Client-B/client-b-site-2] Merge branch 'develop' into 'feat--slider' (d3f64214)
 - [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (15313963)
+- [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (8fd14847)
