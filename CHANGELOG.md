@@ -232,3 +232,4 @@
 - [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (8fd14847)
 - [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (a8dd3772)
 - [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (c4405203)
+- [Client-B/client-b-site-2] feat: refactor SliderSection to use centralized data and improve mo (7015e979)
