@@ -236,3 +236,4 @@
 - [Client-A/client-a-main-site] feat: adjust product list components for checkout and cart TASK-14388 (b525f040)
 - [Client-A/client-a-main-site] refactor: productList lineItems (d1816db4)
 - [Client-B/client-b-site-2] refactor: update Footer component for improved accessibility and la (1cc2aebc)
+- [Client-A/client-a-main-site] refactor: separete discount component (826357fd)
