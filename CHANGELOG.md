@@ -237,3 +237,4 @@
 - [Client-A/client-a-main-site] refactor: productList lineItems (d1816db4)
 - [Client-B/client-b-site-2] refactor: update Footer component for improved accessibility and la (1cc2aebc)
 - [Client-A/client-a-main-site] refactor: separete discount component (826357fd)
+- [Client-A/client-a-main-site] refactor: separete discount component (bce1e2c5)
