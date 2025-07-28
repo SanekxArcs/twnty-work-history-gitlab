@@ -244,3 +244,4 @@
 - [Client-A/client-a-main-site] refactor: separete discount component (7e80eb36)
 - [Client-A/client-a-main-site] refactor: separete discount component (acdc0266)
 - [Client-A/client-a-main-site] refactor: separete discount component (5189026b)
+- [Client-B/client-b-site-2] fix: update breakpoint variable names for consistency in SliderSect (ee8c92b5)
