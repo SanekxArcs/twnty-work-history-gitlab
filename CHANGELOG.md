@@ -247,3 +247,4 @@
 - [Client-B/client-b-site-2] fix: update breakpoint variable names for consistency in SliderSect (ee8c92b5)
 - [Client-B/client-b-site-2] fix: adjust margin and height properties in SliderSection for bette (20c7427c)
 - [Client-B/client-b-site-2] fix: update padding and height properties in SliderSection for impr (0ff25015)
+- [Client-A/client-a-main-site] refactor: separete discount component (4e2f8547)
