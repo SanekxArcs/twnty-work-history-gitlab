@@ -249,3 +249,4 @@
 - [Client-B/client-b-site-2] fix: update padding and height properties in SliderSection for impr (0ff25015)
 - [Client-A/client-a-main-site] refactor: separete discount component (4e2f8547)
 - [Client-A/client-a-main-site] refactor: separete discount component (4d8b46fe)
+- [Client-A/client-a-main-site] refactor: separete discount component (30d6caad)
