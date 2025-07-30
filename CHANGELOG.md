@@ -255,3 +255,4 @@
 - [Client-A/client-a-main-site] refactor: separete discount component (ba8c6453)
 - [Client-A/client-a-main-site] refactor: separete discount component (00a45243)
 - [Client-A/client-a-main-site] refactor: separete discount component (09fbe1a5)
+- [Client-A/client-a-main-site] fix: fix cart button on all steps TASK-14385 (8250ece0)
