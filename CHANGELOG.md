@@ -251,3 +251,4 @@
 - [Client-A/client-a-main-site] refactor: separete discount component (4d8b46fe)
 - [Client-A/client-a-main-site] refactor: separete discount component (30d6caad)
 - [Client-A/client-a-main-site] refactor: separete discount component (d7132236)
+- [Client-A/client-a-main-site] refactor: separete discount component (efd755de)
