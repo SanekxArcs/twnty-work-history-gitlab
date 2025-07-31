@@ -259,3 +259,4 @@
 - [Client-A/client-a-main-site] Merge branch 'feature/checkout_adjustmentsTASK-14385' of gitlab.tw (3b930313)
 - [Client-A/client-a-main-site] Merge branch 'feature/checkout_adjustmentsTASK-14385' of gitlab.tw (e0474d3b)
 - [Client-A/client-a-main-site] Merge branch 'feature/checkout_adjustmentsTASK-14385' into 'fix/ch (56aafe2d)
+- [Client-A/client-a-main-site] fix: step button fix TASK-14393 (475c8e06)
