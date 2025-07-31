@@ -256,3 +256,4 @@
 - [Client-A/client-a-main-site] refactor: separete discount component (00a45243)
 - [Client-A/client-a-main-site] refactor: separete discount component (09fbe1a5)
 - [Client-A/client-a-main-site] fix: fix cart button on all steps TASK-14385 (8250ece0)
+- [Client-A/client-a-main-site] Merge branch 'feature/checkout_adjustmentsTASK-14385' of gitlab.tw (3b930313)
