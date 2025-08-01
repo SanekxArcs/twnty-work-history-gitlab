@@ -261,3 +261,4 @@
 - [Client-A/client-a-main-site] Merge branch 'feature/checkout_adjustmentsTASK-14385' into 'fix/ch (56aafe2d)
 - [Client-A/client-a-main-site] fix: step button fix TASK-14393 (475c8e06)
 - [Client-A/client-a-main-site] fix: product list (b54641f0)
+- [Client-A/client-a-main-site] Merge branch 'feature/checkout_adjustmentsTASK-14385' into 'fix/pr (dfb17051)
