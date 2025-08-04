@@ -270,3 +270,4 @@
 - [Client-B/client-b-site-2] feat: update breakpoint values in SliderSection and globals.css (ebed61c0)
 - [Client-A/client-a-main-site] Merge branch 'feature/Client-A_solar_bento_grid_variation_TASK-1436 (a68b54d2)
 - [Client-A/client-a-main-site] fix: collapse container (fd2d3adc)
+- [Client-A/client-a-main-site] fix: collapse container (dadc19cd)
