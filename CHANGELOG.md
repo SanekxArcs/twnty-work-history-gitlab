@@ -268,3 +268,4 @@
 - [Client-A/client-a-main-site] Merge branch 'feature/checkout_adjustmentsTASK-14385' into 'fix/pr (b4dbe00b)
 - [Client-B/client-b-site-2] feat: update responsive styles in Feature components (09bb8e93)
 - [Client-B/client-b-site-2] feat: update breakpoint values in SliderSection and globals.css (ebed61c0)
+- [Client-A/client-a-main-site] Merge branch 'feature/Client-A_solar_bento_grid_variation_TASK-1436 (a68b54d2)
