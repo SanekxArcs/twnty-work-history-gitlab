@@ -280,3 +280,4 @@
 - [Client-A/client-a-main-site] Merge branch 'feature/Client-A_solar_bento_grid_variation_TASK-1436 (c891d5be)
 - [Client-A/client-a-main-site] Merge branch 'feature/checkout_adjustmentsTASK-14385' into 'fix/fa (7ab0670a)
 - [Client-A/client-a-main-site] Merge branch 'feature/Client-A_solar_bento_grid_variation_TASK-1436 (a01c9089)
+- [Client-B/client-b-site-2] feat: update image assets for improved quality (04b4d5ec)
