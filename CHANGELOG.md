@@ -288,3 +288,4 @@
 - [Client-A/client-a-main-site] Merge branch 'feature/Client-A_solar_bento_grid_variation_TASK-1436 (5b5534e0)
 - [Client-A/client-a-main-site] Merge branch 'feature/Client-A_solar_bento_grid_variation_TASK-1436 (2d8063f3)
 - [Client-B/client-b-site-2] fix: update hero title and subtitle in homeViewData (eb5af762)
+- [Client-B/client-b-site-2] fix: update SEO titles and descriptions in datenschutz, home, and i (8090edfe)
