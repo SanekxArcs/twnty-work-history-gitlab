@@ -290,3 +290,4 @@
 - [Client-B/client-b-site-2] fix: update hero title and subtitle in homeViewData (eb5af762)
 - [Client-B/client-b-site-2] fix: update SEO titles and descriptions in datenschutz, home, and i (8090edfe)
 - [Client-B/client-b-site-2] fix: update SEO titles and descriptions in datenschutz, home, and i (ea7b4f5a)
+- [Client-B/client-b-site-2] fix: update SEO titles and descriptions in datenschutz, home, and i (261e4e20)
