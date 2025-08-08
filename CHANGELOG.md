@@ -292,3 +292,4 @@
 - [Client-B/client-b-site-2] fix: update SEO titles and descriptions in datenschutz, home, and i (ea7b4f5a)
 - [Client-B/client-b-site-2] fix: update SEO titles and descriptions in datenschutz, home, and i (261e4e20)
 - [Client-B/client-b-site-2] fix: update footer and hero text, and modify product label in navig (38fe9d08)
+- [Client-B/client-b-site-2] Merge branch 'develop' into 'hero' (16e68481)
