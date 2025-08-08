@@ -295,3 +295,4 @@
 - [Client-B/client-b-site-2] Merge branch 'develop' into 'hero' (16e68481)
 - [Client-A/client-a-main-site] Merge branch 'feature/Client-A_solar_bento_grid_variation_TASK-1436 (c5de0e4c)
 - [Client-A/client-a-main-site] Merge branch 'feature/Client-A_solar_bento_grid_variation_TASK-1436 (5059e71e)
+- [Client-A/client-a-main-site] Merge branch 'feature/Client-A_solar_bento_grid_variation_TASK-1436 (0b25f739)
