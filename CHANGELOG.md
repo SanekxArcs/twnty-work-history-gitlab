@@ -304,3 +304,4 @@
 - [Client-B/client-b-site-4] feat: Footer component and update footer data (122a4674)
 - [Client-B/client-b-site-4] feat: add video section with mobile and desktop video support (5fed35bb)
 - [Client-B/client-b-site-4] feat: enhance Button styles and update Footer layout for improved d (e1291b8f)
+- [Client-B/client-b-site-4] feat: legal template layout (9132bc01)
