@@ -307,3 +307,4 @@
 - [Client-B/client-b-site-4] feat: legal template layout (9132bc01)
 - [Client-B/client-b-site-4] feat: refactor Footer component to use centralized data and remove (d9853e45)
 - [Client-B/client-b-site-4] feat: add CookieBanner component and integrate it into Layout; upda (cc1d62f6)
+- [Client-B/client-b-site-4] feat: integrate CookieBanner component into Layout; update cookie b (ea974b65)
