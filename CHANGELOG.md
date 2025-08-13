@@ -314,3 +314,4 @@
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'test/TASK-14046_TASK-14120_TASK-14263' (59db34b4)
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'test/TASK-14046_TASK-14120_TASK-14263' (55e68dff)
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'test/TASK-14046_TASK-14120_TASK-14263' (a5b50809)
+- [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (5086e41b)
