@@ -323,3 +323,4 @@
 - [Client-B/client-b-site-2] feat: implement infinite scrolling for SliderSection and adjust car (4921aa02)
 - [Client-B/client-b-site-2] feat: integrate router for dynamic header visibility and logo color (d7d5317d)
 - [Client-B/client-b-site-2] feat: integrate router for dynamic header visibility and logo color (80fbddd2)
+- [Client-B/client-b-site-2] feat: integrate router for dynamic header visibility and logo color (4867c104)
