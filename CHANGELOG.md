@@ -325,3 +325,4 @@
 - [Client-B/client-b-site-2] feat: integrate router for dynamic header visibility and logo color (80fbddd2)
 - [Client-B/client-b-site-2] feat: integrate router for dynamic header visibility and logo color (4867c104)
 - [Client-A/client-a-main-site] feat: implement skyscraper banner local and global TASK-13077 (b7e82812)
+- [Client-B/client-b-site-2] feat: enhance scrollbar visibility and scrolling behavior for impro (56a40602)
