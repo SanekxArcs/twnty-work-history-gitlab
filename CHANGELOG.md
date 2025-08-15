@@ -320,3 +320,4 @@
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (9c1e90bc)
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (6d23e527)
 - [Client-B/client-b-site-2] feat: implement Desktop and Mobile slider views with animations (2514f935)
+- [Client-B/client-b-site-2] feat: implement infinite scrolling for SliderSection and adjust car (4921aa02)
