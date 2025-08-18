@@ -331,3 +331,4 @@
 - [Client-B/client-b-site-3] refactor: remove unused PageScrollContext and links configuration (92480b1d)
 - [Client-B/client-b-site-3] refactor: update Header component structure and styling (211e6ae7)
 - [Client-B/client-b-site-2] feat: update breakpoint for responsive design and adjust SliderSect (38dedd64)
+- [Client-B/client-b-site-3] feat: enhance Footer component with additional copyright informatio (7ad547ac)
