@@ -328,3 +328,4 @@
 - [Client-B/client-b-site-2] feat: enhance scrollbar visibility and scrolling behavior for impro (56a40602)
 - [Client-B/client-b-site-4] fix: update dev script to optimize images before starting developme (d66b73f8)
 - [Client-B/client-b-site-3] init (bc0bad68)
+- [Client-B/client-b-site-3] refactor: remove unused PageScrollContext and links configuration (92480b1d)
