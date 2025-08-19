@@ -333,3 +333,4 @@
 - [Client-B/client-b-site-2] feat: update breakpoint for responsive design and adjust SliderSect (38dedd64)
 - [Client-B/client-b-site-3] feat: enhance Footer component with additional copyright informatio (7ad547ac)
 - [Client-B/client-b-site-3] feat: implement Branch component with GIF animation and dynamic title (20257fb6)
+- [Client-A/client-a-main-site] feat: refactor banner handling and add BannerSkyscraper component (dbfd5f64)
