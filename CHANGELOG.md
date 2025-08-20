@@ -336,3 +336,4 @@
 - [Client-A/client-a-main-site] feat: refactor banner handling and add BannerSkyscraper component (dbfd5f64)
 - [Client-B/client-b-site-3] feat: update Button styles, enhance CookieBanner appearance, and in (2ebd6c9d)
 - [Client-B/client-b-site-3] feat: update Button styles, enhance CookieBanner appearance, and in (41805cdf)
+- [Client-B/client-b-site-3] feat: update Button styles, enhance CookieBanner appearance, and in (02b0e8b5)
