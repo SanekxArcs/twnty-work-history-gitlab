@@ -342,3 +342,4 @@
 - [Client-B/client-b-site-4] feat: update product link in config and remove console log from Hea (2bea104e)
 - [Client-B/client-b-site-4] feat: implement CookieBanner component with consent management and (8803ff0e)
 - [Client-B/client-b-site-4] feat: enhance image optimization script with manifest caching and i (70342398)
+- [Client-B/client-b-site-3] feat: implement CookieBanner component with consent management and (c260445c)
