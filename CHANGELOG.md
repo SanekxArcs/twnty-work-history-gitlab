@@ -340,3 +340,4 @@
 - [Client-B/client-b-site-3] Merge branch 'develop' into 'feat/branch-section' (9015377f)
 - [Client-B/client-b-site-4] feat: update video files for Germany landing page and apply Tailwin (856bc7cc)
 - [Client-B/client-b-site-4] feat: update product link in config and remove console log from Hea (2bea104e)
+- [Client-B/client-b-site-4] feat: implement CookieBanner component with consent management and (8803ff0e)
