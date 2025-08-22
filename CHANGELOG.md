@@ -346,3 +346,4 @@
 - [Client-B/client-b-site-3] feat: implement CookieBanner component with consent management and (160e9aa8)
 - [Client-B/client-b-site-2] fix: refactor footer links rendering order (60026684)
 - [Client-B/client-b-site-3] refactor: update NotFoundTemplate to use Link component for navigation (483c4afe)
+- [Client-A/client-a-main-site] fix/update font sizes, styles (dbcbe12d)
