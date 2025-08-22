@@ -344,3 +344,4 @@
 - [Client-B/client-b-site-4] feat: enhance image optimization script with manifest caching and i (70342398)
 - [Client-B/client-b-site-3] feat: implement CookieBanner component with consent management and (c260445c)
 - [Client-B/client-b-site-3] feat: implement CookieBanner component with consent management and (160e9aa8)
+- [Client-B/client-b-site-2] fix: refactor footer links rendering order (60026684)
