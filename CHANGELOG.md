@@ -347,3 +347,4 @@
 - [Client-B/client-b-site-2] fix: refactor footer links rendering order (60026684)
 - [Client-B/client-b-site-3] refactor: update NotFoundTemplate to use Link component for navigation (483c4afe)
 - [Client-A/client-a-main-site] fix/update font sizes, styles (dbcbe12d)
+- [Client-B/client-b-site-4] feat(ScrollImageSequence): optimize image loading and drawing logic (efc58cb8)
