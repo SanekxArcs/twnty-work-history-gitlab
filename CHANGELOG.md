@@ -349,3 +349,4 @@
 - [Client-A/client-a-main-site] fix/update font sizes, styles (dbcbe12d)
 - [Client-B/client-b-site-4] feat(ScrollImageSequence): optimize image loading and drawing logic (efc58cb8)
 - [Client-B/client-b-site-4] feat: update Footer and Header components to enhance link styling a (29b30390)
+- [Client-B/client-b-site-4] feat: adjust logo width in Footer component to make bigger (fb4e2f3b)
