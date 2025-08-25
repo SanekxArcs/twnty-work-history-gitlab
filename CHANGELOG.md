@@ -354,3 +354,4 @@
 - [Client-B/client-b-site-4] feat: refactor VideoSection component for improved structure and st (4ae10799)
 - [Client-B/client-b-site-4] fix(Hero): adjust animation duration and increase preload ahead for (1fc2ab7c)
 - [Client-B/client-b-site-4] feat: update Container component max-width for improved responsiveness (44809215)
+- [Client-B/client-b-site-3] Remove unused assets and update component imports for better organi (d9be4de0)
