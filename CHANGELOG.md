@@ -357,3 +357,4 @@
 - [Client-B/client-b-site-3] Remove unused assets and update component imports for better organi (d9be4de0)
 - [Client-B/client-b-site-3] style: update Header component styles for improved layout and respo (53541cd2)
 - [Client-B/client-b-site-3] style: update Header component styles for improved layout and respo (d315f64f)
+- [Client-B/client-b-site-3] Merge branch 'develop' into 'feat/lotttie' (49492719)
