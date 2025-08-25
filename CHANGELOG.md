@@ -352,3 +352,4 @@
 - [Client-B/client-b-site-4] feat: adjust logo width in Footer component to make bigger (fb4e2f3b)
 - [Client-B/client-b-site-4] feat: refactor VideoSection component for improved structure and st (c039479d)
 - [Client-B/client-b-site-4] feat: refactor VideoSection component for improved structure and st (4ae10799)
+- [Client-B/client-b-site-4] fix(Hero): adjust animation duration and increase preload ahead for (1fc2ab7c)
