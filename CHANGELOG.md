@@ -361,3 +361,4 @@
 - [Client-B/client-b-site-3] fix: reorder links in HomeViewData to include impressum (3f1bac6c)
 - [Client-B/client-b-site-3] refactor: update CookieBanner and Earth components to improve layou (379de8fb)
 - [Client-A/client-a-main-site] fix(styles): rewrite units related to vw (9482ded5)
+- [Client-A/client-a-main-site] fix: fixed bugs after QA (e288efa9)
