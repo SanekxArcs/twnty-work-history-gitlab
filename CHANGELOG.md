@@ -363,3 +363,4 @@
 - [Client-A/client-a-main-site] fix(styles): rewrite units related to vw (9482ded5)
 - [Client-A/client-a-main-site] fix: fixed bugs after QA (e288efa9)
 - [Client-A/client-a-main-site] refactor: update PopupVideo styles and adjust VideosLibrary (c076a2ff)
+- [Client-B/client-b-site-3] fix: update product link to the correct URL (4df74649)
