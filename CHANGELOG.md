@@ -367,3 +367,4 @@
 - [Client-A/client-a-main-site] feat: add orbit card to cart popup TASK-14561 (d92beaa2)
 - [Client-A/client-a-main-site] fix(styles): rewrite units related to vw (226163f7)
 - [Client-A/client-a-main-site] Merge branch 'develop' into 'feature/Client-A_solar_bento_grid_varia (19489afc)
+- [Client-A/client-a-main-site] fix(styles): rewrite units related to vw (b5fdb1f2)
