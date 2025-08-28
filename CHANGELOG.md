@@ -365,3 +365,4 @@
 - [Client-A/client-a-main-site] refactor: update PopupVideo styles and adjust VideosLibrary (c076a2ff)
 - [Client-B/client-b-site-3] fix: update product link to the correct URL (4df74649)
 - [Client-A/client-a-main-site] feat: add orbit card to cart popup TASK-14561 (d92beaa2)
+- [Client-A/client-a-main-site] fix(styles): rewrite units related to vw (226163f7)
