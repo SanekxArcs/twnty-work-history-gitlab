@@ -373,3 +373,4 @@
 - [Client-A/client-a-main-site] fix: istockcard hover effect and update supportcard text styles for (a1e5ad4d)
 - [Client-A/client-a-main-site] feat: add PowerCardV2 component and integrate into BentoGrid; updat (4f44a6a1)
 - [Client-A/client-a-main-site] feat: add PowerCardV2 component and integrate into BentoGrid; updat (b7d829fb)
+- [Client-B/client-b-site-3] style: update text sizes and line heights in globals.css; adjust la (96ab9a67)
