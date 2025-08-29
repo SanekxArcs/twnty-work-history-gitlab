@@ -370,3 +370,4 @@
 - [Client-A/client-a-main-site] fix(styles): rewrite units related to vw (b5fdb1f2)
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (6c57e7db)
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (71c3090a)
+- [Client-A/client-a-main-site] fix: istockcard hover effect and update supportcard text styles for (a1e5ad4d)
