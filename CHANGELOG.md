@@ -380,3 +380,4 @@
 - [Client-A/client-a-main-site] fix: adjust popup height to content size TASK-14046 (4ad6e8f8)
 - [Client-A/client-a-main-site] fix: adjust popup height to content size TASK-14046 (4380a5b5)
 - [Client-A/client-a-main-site] feat: make progressbar adjustments on checkout page TASK-14509 (04ae7df7)
+- [Client-A/client-a-main-site] Merge branch 'feature/Fix-Top-Navigation-Progress-Bar-Calculation-a (83195c84)
