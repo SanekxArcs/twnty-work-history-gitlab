@@ -377,3 +377,4 @@
 - [Client-A/client-a-main-site] feat: implement bento grid new cards variations TASK-14368 (efa37397)
 - [Client-A/client-a-main-site] feat: implement bento grid new cards variations TASK-14368 (2a5d5483)
 - [Client-A/client-a-main-site] feat: implement bento grid new cards variations TASK-14368 (590a3777)
+- [Client-A/client-a-main-site] fix: adjust popup height to content size TASK-14046 (4ad6e8f8)
