@@ -382,3 +382,4 @@
 - [Client-A/client-a-main-site] feat: make progressbar adjustments on checkout page TASK-14509 (04ae7df7)
 - [Client-A/client-a-main-site] Merge branch 'feature/Fix-Top-Navigation-Progress-Bar-Calculation-a (83195c84)
 - [Client-A/client-a-main-site] fix: ensure consistent product card sizes TASK-12937 (33bddbdb)
+- [Client-A/client-a-main-site] feat: apply new design to video page TASK-14263 (7b42b3b2)
