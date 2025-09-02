@@ -385,3 +385,4 @@
 - [Client-A/client-a-main-site] feat: apply new design to video page TASK-14263 (7b42b3b2)
 - [Client-A/client-a-main-site] fix: set max-height, enable scroll, and standardize size TASK-14120 (b9d0c5fa)
 - [Client-A/client-a-main-site] refactor: update PopupVideo styles and adjust VideosLibrary (71f1a439)
+- [Client-A/client-a-configurator] fix: Investigate and address ARIA issues in 3rd party configurator (5e6fc95d)
