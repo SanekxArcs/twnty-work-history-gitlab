@@ -383,3 +383,4 @@
 - [Client-A/client-a-main-site] Merge branch 'feature/Fix-Top-Navigation-Progress-Bar-Calculation-a (83195c84)
 - [Client-A/client-a-main-site] fix: ensure consistent product card sizes TASK-12937 (33bddbdb)
 - [Client-A/client-a-main-site] feat: apply new design to video page TASK-14263 (7b42b3b2)
+- [Client-A/client-a-main-site] fix: set max-height, enable scroll, and standardize size TASK-14120 (b9d0c5fa)
