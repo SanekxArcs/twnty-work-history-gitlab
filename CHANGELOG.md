@@ -387,3 +387,4 @@
 - [Client-A/client-a-main-site] refactor: update PopupVideo styles and adjust VideosLibrary (71f1a439)
 - [Client-A/client-a-configurator] fix: Investigate and address ARIA issues in 3rd party configurator (5e6fc95d)
 - [Client-A/client-a-main-site] feat: implement bento grid new cards variations TASK-14368 (00ccdb76)
+- [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (5344e44e)
