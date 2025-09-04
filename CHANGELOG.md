@@ -390,3 +390,4 @@
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (5344e44e)
 - [Client-A/client-a-main-site] feat: make progressbar adjustments on checkout page TASK-14509 (07c296c8)
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (abee00c5)
+- [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (abee00c5)
