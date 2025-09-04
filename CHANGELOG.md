@@ -392,3 +392,4 @@
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (abee00c5)
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (abee00c5)
 - [Client-A/client-a-main-site] feat: auto shift hero icons to dark on mobile TASK-14237 (fd42e957)
+- [Client-A/client-a-main-site] feat: auto shift hero icons to dark on mobile TASK-14237 (ad40d1a4)
