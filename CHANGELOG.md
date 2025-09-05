@@ -399,3 +399,4 @@
 - [Client-A/client-a-configurator] Merge branch 'feature/accessibility_partner_configurator_TASK-14494 (a046f33c)
 - [Client-A/client-a-main-site] feat: implement bento grid new cards variations TASK-14368 (f569e9c3)
 - [Client-B/client-b-site-4] fix: update button and link styles for consistency (07) (69af2924)
+- [Client-B/client-b-site-4] fix: adjust layout and styling for VideoSection component (01, 02, 06) (645be663)
