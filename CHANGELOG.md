@@ -400,3 +400,4 @@
 - [Client-A/client-a-main-site] feat: implement bento grid new cards variations TASK-14368 (f569e9c3)
 - [Client-B/client-b-site-4] fix: update button and link styles for consistency (07) (69af2924)
 - [Client-B/client-b-site-4] fix: adjust layout and styling for VideoSection component (01, 02, 06) (645be663)
+- [Client-B/client-b-site-4] Merge branch 'fix/adjustments-27-08' of gitlab.agency.de:agency (fbab7262)
