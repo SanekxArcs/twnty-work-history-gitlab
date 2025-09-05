@@ -395,3 +395,4 @@
 - [Client-A/client-a-main-site] feat: auto shift hero icons to dark on mobile TASK-14237 (ad40d1a4)
 - [Client-A/client-a-main-site] feat: implement bento grid new cards variations TASK-14368 (7053e730)
 - [Client-A/client-a-configurator] fix: Investigate and address ARIA issues in 3rd party configurator (a51e7f7b)
+- [Client-A/client-a-main-site] feat: auto shift hero icons to dark on mobile TASK-14237 (0da3c90d)
