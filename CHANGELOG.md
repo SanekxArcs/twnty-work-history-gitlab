@@ -402,3 +402,4 @@
 - [Client-B/client-b-site-4] fix: adjust layout and styling for VideoSection component (01, 02, 06) (645be663)
 - [Client-B/client-b-site-4] Merge branch 'fix/adjustments-27-08' of gitlab.agency.de:agency (fbab7262)
 - [Client-B/client-b-site-4] fix: update styles for Information component to improve visibility (ce8fe796)
+- [Client-B/client-b-site-3] style: adjust positioning of elements in King component (17) (6c29f757)
