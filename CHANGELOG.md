@@ -408,3 +408,4 @@
 - [Client-B/client-b-site-3] style: adjust scale for product link in Header component for improv (97280801)
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (9ed045ed)
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (5b352109)
+- [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (e9ac4d93)
