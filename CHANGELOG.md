@@ -406,3 +406,4 @@
 - [Client-B/client-b-site-3] style: adjust spacing calculation in Text component for improved la (1f2a5237)
 - [Client-B/client-b-site-3] style: refactor title rendering and adjust layout in OurStory compo (342fc9fc)
 - [Client-B/client-b-site-3] style: adjust scale for product link in Header component for improv (97280801)
+- [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (9ed045ed)
