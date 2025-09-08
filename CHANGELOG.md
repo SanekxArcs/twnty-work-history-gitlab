@@ -403,3 +403,4 @@
 - [Client-B/client-b-site-4] Merge branch 'fix/adjustments-27-08' of gitlab.agency.de:agency (fbab7262)
 - [Client-B/client-b-site-4] fix: update styles for Information component to improve visibility (ce8fe796)
 - [Client-B/client-b-site-3] style: adjust positioning of elements in King component (17) (6c29f757)
+- [Client-B/client-b-site-3] style: adjust spacing calculation in Text component for improved la (1f2a5237)
