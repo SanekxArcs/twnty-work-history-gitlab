@@ -415,3 +415,4 @@
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (55d7e008)
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (539245e5)
 - [Client-A/client-a-configurator] feat: adj (c6071696)
+- [Client-A/client-a-configurator] feat: make adjustments (94282a0e)
