@@ -419,3 +419,4 @@
 - [Client-A/client-a-configurator] feat: add bento grid reworked functionality TASK-14506 (2e77eb29)
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (b79a0782)
 - [Client-A/client-a-configurator] fix: adjust configurator popups and grid alignment for images TASK (8cb8e9e3)
+- [Client-A/client-a-configurator] fix: adjust configurator popups and grid alignment for images TASK (ff72d8e3)
