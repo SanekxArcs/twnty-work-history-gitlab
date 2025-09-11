@@ -417,3 +417,4 @@
 - [Client-A/client-a-configurator] feat: adj (c6071696)
 - [Client-A/client-a-configurator] feat: make adjustments (94282a0e)
 - [Client-A/client-a-configurator] feat: add bento grid reworked functionality TASK-14506 (2e77eb29)
+- [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (b79a0782)
