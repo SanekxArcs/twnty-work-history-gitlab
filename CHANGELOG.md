@@ -422,3 +422,4 @@
 - [Client-A/client-a-configurator] fix: adjust configurator popups and grid alignment for images TASK (ff72d8e3)
 - [Client-A/client-a-configurator] fix: adjust configurator popups and grid alignment for images TASK (84738ec2)
 - [Client-B/client-b-site-3] style: add overflow hidden to Hero section and adjust text scaling (333c63bf)
+- [Client-A/client-a-main-site] feat: implement scroll stop for blog skyscraper banner TASK-14889 (3a56ecfd)
