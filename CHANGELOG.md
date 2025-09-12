@@ -420,3 +420,4 @@
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (b79a0782)
 - [Client-A/client-a-configurator] fix: adjust configurator popups and grid alignment for images TASK (8cb8e9e3)
 - [Client-A/client-a-configurator] fix: adjust configurator popups and grid alignment for images TASK (ff72d8e3)
+- [Client-A/client-a-configurator] fix: adjust configurator popups and grid alignment for images TASK (84738ec2)
