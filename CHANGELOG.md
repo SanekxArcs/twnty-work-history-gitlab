@@ -426,3 +426,4 @@
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (51a2b5f8)
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (9f923aef)
 - [Client-B/client-b-site-3] style: enhance layout and text styling in Branch and OurStory compo (a0d98aff)
+- [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (800da609)
