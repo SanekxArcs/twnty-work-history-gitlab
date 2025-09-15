@@ -432,3 +432,4 @@
 - [Client-D/client-d-webshop] feat: develop app section for PDP #869ab4jzg (0d2dc08c)
 - [Client-D/client-d-webshop] feat: implement bento grid sections for PDP #869aav108 (48ccf9c1)
 - [Client-D/client-d-webshop] feat: implement bento grid sections for PDP #869aav108 (30581d1f)
+- [Client-D/client-d-webshop] Merge branch 'feature/pdp_app_section_869ab4jzg' of gitlab.agency (9063c081)
