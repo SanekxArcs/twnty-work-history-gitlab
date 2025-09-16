@@ -434,3 +434,4 @@
 - [Client-D/client-d-webshop] feat: implement bento grid sections for PDP #869aav108 (30581d1f)
 - [Client-D/client-d-webshop] Merge branch 'feature/pdp_app_section_869ab4jzg' of gitlab.agency (9063c081)
 - [Client-D/client-d-webshop] feat: Develop static app section for PDP #869ab4jzg (372851c5)
+- [Client-B/client-b-site-3] style: adjust padding in Hero component for improved layout consist (1fbbd7dc)
