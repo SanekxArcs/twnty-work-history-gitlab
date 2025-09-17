@@ -436,3 +436,4 @@
 - [Client-D/client-d-webshop] feat: Develop static app section for PDP #869ab4jzg (372851c5)
 - [Client-B/client-b-site-3] style: adjust padding in Hero component for improved layout consist (1fbbd7dc)
 - [Client-B/client-b-site-3] style: adjust bottom padding in Hero component for improved layout (f3d2179c)
+- [Client-B/client-b-site-3] Merge branch 'fix/adjustments-05-09-v2' into 'develop' (35f02da7)
