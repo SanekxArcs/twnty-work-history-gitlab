@@ -439,3 +439,4 @@
 - [Client-B/client-b-site-3] Merge branch 'fix/adjustments-05-09-v2' into 'develop' (35f02da7)
 - [Client-D/client-d-webshop] feat: implement bento grid sections for PDP #869aav108 (41234b96)
 - [Client-D/client-d-webshop] feat: Develop static app section for PDP #869ab4jzg (346a2a74)
+- [Client-D/client-d-webshop] feat: implement FAQ atom component #869aauwxq (f70a5992)
