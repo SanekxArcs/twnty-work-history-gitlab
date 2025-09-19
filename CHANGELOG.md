@@ -441,3 +441,4 @@
 - [Client-D/client-d-webshop] feat: Develop static app section for PDP #869ab4jzg (346a2a74)
 - [Client-D/client-d-webshop] feat: implement FAQ atom component #869aauwxq (f70a5992)
 - [Client-D/client-d-webshop] feat: implement FAQ atom component #869aauwxq (c12f2d7a)
+- [Client-D/client-d-webshop] feat: implement FAQ atom component #869aauwxq (debea2c2)
