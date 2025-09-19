@@ -446,3 +446,4 @@
 - [Client-D/client-d-webshop] feat: Implement PDP image gallery component from Client-A to VueJs # (713cc1bf)
 - [Client-D/client-d-webshop] feat: implement FAQ atom component #869aauwxq (40c4fa1c)
 - [Client-D/client-d-webshop] feat: implement FAQ atom component #869aauwxq (643c4d69)
+- [Client-D/client-d-webshop] feat: implement FAQ atom component #869aauwxq (86993680)
