@@ -450,3 +450,4 @@
 - [Client-D/client-d-webshop] feat: implement FAQ atom component #869aauwxq (d629e260)
 - [Client-D/client-d-webshop] feat: Implement PDP image gallery component from Client-A to VueJs # (c15bde20)
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (e7178059)
+- [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (b38b55c5)
