@@ -452,3 +452,4 @@
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (e7178059)
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (b38b55c5)
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (dfececdc)
+- [Client-D/client-d-webshop] feat: update layout header for mobile responsiveness (9ad0110e)
