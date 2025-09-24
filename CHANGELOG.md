@@ -458,3 +458,4 @@
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (871d15e9)
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (fff03a18)
 - [Client-D/client-d-webshop] feat: task 1 text line height increase (bdc9dcdb)
+- [Client-D/client-d-webshop] fix: task 4 delete font-300 from buttons (620166f0)
