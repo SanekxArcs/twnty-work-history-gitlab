@@ -457,3 +457,4 @@
 - [Client-D/client-d-webshop] fix: adjust layout and styling for CmsBlockGalleryBuybox and VideoP (1ad28a7a)
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (871d15e9)
 - [Client-A/client-a-main-site] feat: implement balcony systems ebook page #wdew-13859 (fff03a18)
+- [Client-D/client-d-webshop] feat: task 1 text line height increase (bdc9dcdb)
