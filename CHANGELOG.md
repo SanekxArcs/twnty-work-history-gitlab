@@ -461,3 +461,4 @@
 - [Client-D/client-d-webshop] fix: task 4 delete font-300 from buttons (620166f0)
 - [Client-A/client-a-main-site] Merge branch 'staging' into 'develop' (6e3b43a5)
 - [Client-A/client-a-main-site] fix: adjust popup height to content size TASK-14046 (c6f9dc88)
+- [Client-A/client-a-main-site] fix: adjust popup height to content size TASK-14046 (ec2d6f9e)
