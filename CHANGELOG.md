@@ -464,3 +464,4 @@
 - [Client-A/client-a-main-site] fix: adjust popup height to content size TASK-14046 (ec2d6f9e)
 - [Client-A/client-a-main-site] fix: ensure consistent product card sizes TASK-12937 (c47baf23)
 - [Client-A/client-a-main-site] Merge branch 'staging' into 'develop' (6e3b43a5)
+- [Client-A/client-a-main-site] fix: ensure consistent product card sizes TASK-12937 (a943d08d)
