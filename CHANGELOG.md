@@ -468,3 +468,4 @@
 - [Client-D/client-d-checkout] feat: update API URLs to use environment variable for store front (3306d3f8)
 - [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (a1f39b5b)
 - [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (129e3c47)
+- [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (55365c73)
