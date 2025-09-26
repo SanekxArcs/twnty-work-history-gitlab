@@ -466,3 +466,4 @@
 - [Client-A/client-a-main-site] Merge branch 'staging' into 'develop' (6e3b43a5)
 - [Client-A/client-a-main-site] fix: ensure consistent product card sizes TASK-12937 (a943d08d)
 - [Client-D/client-d-checkout] feat: update API URLs to use environment variable for store front (3306d3f8)
+- [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (a1f39b5b)
