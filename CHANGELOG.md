@@ -478,3 +478,4 @@
 - [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (232ca416)
 - [Client-A/client-a-main-site] Merge branch 'staging' into 'develop' (a3a2aa5c)
 - [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (de9e8be8)
+- [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (ef4b6623)
