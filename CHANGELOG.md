@@ -484,3 +484,4 @@
 - [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (38fcc714)
 - [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (6e8a6d49)
 - [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (06cd79f4)
+- [Client-A/client-a-main-site] feat: make new styles on global banner TASK-14933 (71fc5ec0)
