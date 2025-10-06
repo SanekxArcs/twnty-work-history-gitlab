@@ -494,3 +494,4 @@
 - [Client-A/client-a-main-site] Merge branch 'revert-9c6d8e57' into 'develop' (f568c6be)
 - [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (222e64e6)
 - [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (6f9efa73)
+- [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (94d7341e)
