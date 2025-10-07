@@ -501,3 +501,4 @@
 - [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (dcdc7d42)
 - [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (f41bf5bb)
 - [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (7d212058)
+- [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (c10ee86d)
