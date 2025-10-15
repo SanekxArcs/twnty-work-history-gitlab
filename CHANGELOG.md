@@ -525,3 +525,4 @@
 - [Client-A/client-a-main-site] feat: implement top menu navigation redesign and global banner upda (1853e125)
 - [Client-A/client-a-main-site] fix: restore default browser scroll bar visibility #wdev-15089 (ac223dfd)
 - [Client-A/client-a-main-site] fix: restore default browser scroll bar visibility #wdev-15089 (a8ce3c87)
+- [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (13e1354d)
