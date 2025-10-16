@@ -527,3 +527,4 @@
 - [Client-A/client-a-main-site] fix: restore default browser scroll bar visibility #wdev-15089 (a8ce3c87)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (13e1354d)
 - [Client-A/client-a-main-site] feat: implement hero slider component TASK-15157 (e680ee76)
+- [Client-A/client-a-main-site] feat: implement hero slider component TASK-15157 (06e06f14)
