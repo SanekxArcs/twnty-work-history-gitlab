@@ -546,3 +546,4 @@
 - [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (508b17e3)
 - [Client-A/client-a-main-site] feat: apply new design to video page TASK-14263 (94452664)
 - [Client-A/client-a-main-site] feat: implement scroll stop for blog skyscraper banner TASK-14889 (3235a1c2)
+- [Client-A/client-a-main-site] feat: implement scroll stop for blog skyscraper banner TASK-14889 (4e2c33ee)
