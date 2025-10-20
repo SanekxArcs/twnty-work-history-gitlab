@@ -543,3 +543,4 @@
 - [Client-A/client-a-main-site] feat: implement page-specific content variation for bento grid #WDE (5dd2af36)
 - [Client-A/client-a-main-site] fix: set max-height, enable scroll, and standardize size TASK-14120 (e30398eb)
 - [Client-A/client-a-main-site] fix: set max-height, enable scroll, and standardize size TASK-14120 (a19e71e2)
+- [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (508b17e3)
