@@ -561,3 +561,4 @@
 - [Client-A/client-a-main-site] feat: implement hero slider component TASK-15157 (d86c1078)
 - [Client-A/client-a-main-site] feat: implement hero slider component TASK-15157 (3d73dc3b)
 - [Client-A/client-a-main-site] feat: implement hero slider component TASK-15157 (2b6dfa64)
+- [Client-A/client-a-main-site] feat: implement hero slider component TASK-15157 (aa9cd955)
