@@ -578,3 +578,4 @@
 - [Client-A/client-a-main-site] feat: implement accordion section with full-width image and centere (780b6adb)
 - [Client-A/client-a-main-site] feat: implement hero slider component TASK-15157 (1d378c80)
 - [Client-A/client-a-main-site] feat: implement hero slider component TASK-15157 (17d498bd)
+- [Client-A/client-a-main-site] feat: implement accordion section with full-width image and centere (a4884865)
