@@ -585,3 +585,4 @@
 - [Client-A/client-a-main-site] feat: implement accordion section with full-width image and centere (684f1ccb)
 - [Client-A/client-a-main-site] feat: add overlay to mega menu and adjust submenu spacing TASK-15280 (f58f6de8)
 - [Client-A/client-a-main-site] Merge branch 'feature/resolve-top-menu-code-review_TASK-15069' of g (61fca235)
+- [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (4072cc25)
