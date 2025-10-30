@@ -590,3 +590,4 @@
 - [Client-A/client-a-main-site] feat: add "wärmepumpe" to top navigation TASK-15273 (a25ea077)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (0d57a941)
 - [Client-A/client-a-main-site] feat: implement scroll stop for blog skyscraper banner TASK-14889 (6fc893f7)
+- [Client-A/client-a-main-site] feat: implement scroll stop for blog skyscraper banner TASK-14889 (2d42ef88)
