@@ -587,3 +587,4 @@
 - [Client-A/client-a-main-site] Merge branch 'feature/resolve-top-menu-code-review_TASK-15069' of g (61fca235)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (4072cc25)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (a6cd9c95)
+- [Client-A/client-a-main-site] feat: add "wärmepumpe" to top navigation TASK-15273 (a25ea077)
