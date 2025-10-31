@@ -599,3 +599,4 @@
 - [Client-A/client-a-main-site] feat: add overlay to mega menu and adjust submenu spacing TASK-15280 (0e737748)
 - [Client-A/client-a-main-site] feat: add overlay to mega menu and adjust submenu spacing TASK-15280 (b9b15cf7)
 - [Client-A/client-a-main-site] feat: implement hero slider component TASK-15157 (9189db5f)
+- [Client-A/client-a-main-site] fix: restore bento grid card content after click TASK-14735 (43cd9a66)
