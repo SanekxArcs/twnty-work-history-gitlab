@@ -592,3 +592,4 @@
 - [Client-A/client-a-main-site] feat: implement scroll stop for blog skyscraper banner TASK-14889 (6fc893f7)
 - [Client-A/client-a-main-site] feat: implement scroll stop for blog skyscraper banner TASK-14889 (2d42ef88)
 - [Client-A/client-a-main-site] feat: implement accordion section with full-width image and centere (e6324f8c)
+- [Client-A/client-a-main-site] feat: make adjustments TASK-15162 (621ab245)
