@@ -595,3 +595,4 @@
 - [Client-A/client-a-main-site] feat: make adjustments TASK-15162 (621ab245)
 - [Client-A/client-a-main-site] feat: make adjustments TASK-15162 (d0d5f617)
 - [Client-A/client-a-main-site] feat: make adjustments TASK-15162 (f912cbd9)
+- [Client-A/client-a-main-site] feat: implement accordion section with full-width image and centere (919e3261)
