@@ -601,3 +601,4 @@
 - [Client-A/client-a-main-site] feat: implement hero slider component TASK-15157 (9189db5f)
 - [Client-A/client-a-main-site] fix: restore bento grid card content after click TASK-14735 (43cd9a66)
 - [Client-A/client-a-main-site] feat: implement hero slider component TASK-15157 (8c24b18c)
+- [Client-A/client-a-main-site] feat: implement hero slider component TASK-15157 (0f500097)
