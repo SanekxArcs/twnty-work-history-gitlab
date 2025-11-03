@@ -603,3 +603,4 @@
 - [Client-A/client-a-main-site] feat: implement hero slider component TASK-15157 (8c24b18c)
 - [Client-A/client-a-main-site] feat: implement hero slider component TASK-15157 (0f500097)
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (8a0e5975)
+- [Client-A/client-a-main-site] feat: add blog articles section to Resource Hub TASK-15293 (5c4ec304)
