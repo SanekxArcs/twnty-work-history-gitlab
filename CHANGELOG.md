@@ -605,3 +605,4 @@
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (8a0e5975)
 - [Client-A/client-a-main-site] feat: add blog articles section to Resource Hub TASK-15293 (5c4ec304)
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (a7ecd9ef)
+- [Client-A/client-a-main-site] feat: enhance AccordionWithImageSection with mixed mode and sticky (d8b5c81c)
