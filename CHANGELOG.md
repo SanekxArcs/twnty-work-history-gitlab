@@ -607,3 +607,4 @@
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (a7ecd9ef)
 - [Client-A/client-a-main-site] feat: enhance AccordionWithImageSection with mixed mode and sticky (d8b5c81c)
 - [Client-A/client-a-main-site] feat: add removing of solar coupon logic on cart TASK-15001 (24fb8637)
+- [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (c1c74061)
