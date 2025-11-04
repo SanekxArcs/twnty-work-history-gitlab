@@ -613,3 +613,4 @@
 - [Client-A/client-a-main-site] feat: implement scroll stop for blog skyscraper banner TASK-14889 (829dcfca)
 - [Client-A/client-a-main-site] feat: add removing of solar coupon logic on cart TASK-15001 (ca191f0c)
 - [Client-A/client-a-main-site] feat: implement scroll stop for blog skyscraper banner TASK-14889 (5c534b70)
+- [Client-A/client-a-main-site] feat: add styles for ContentImage with responsive adjustments (31be78d7)
