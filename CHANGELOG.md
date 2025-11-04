@@ -609,3 +609,4 @@
 - [Client-A/client-a-main-site] feat: add removing of solar coupon logic on cart TASK-15001 (24fb8637)
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (c1c74061)
 - [Client-A/client-a-main-site] feat: add blog articles section to Resource Hub TASK-15293 (01b969c8)
+- [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (83887c98)
