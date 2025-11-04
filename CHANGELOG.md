@@ -611,3 +611,4 @@
 - [Client-A/client-a-main-site] feat: add blog articles section to Resource Hub TASK-15293 (01b969c8)
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (83887c98)
 - [Client-A/client-a-main-site] feat: implement scroll stop for blog skyscraper banner TASK-14889 (829dcfca)
+- [Client-A/client-a-main-site] feat: add removing of solar coupon logic on cart TASK-15001 (ca191f0c)
