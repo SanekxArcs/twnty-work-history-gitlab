@@ -617,3 +617,4 @@
 - [Client-A/client-a-main-site] feat: enhance ProgressBar with responsive styling and add index/len (11141bc0)
 - [Client-A/client-a-main-site] feat: implement scroll stop for blog skyscraper banner TASK-14889 (d5cb56ba)
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (134ca22e)
+- [Client-A/client-a-main-site] feat: enhance AccordionWithImageSection with image handling and new (b6a91f47)
