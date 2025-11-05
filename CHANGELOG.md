@@ -616,3 +616,4 @@
 - [Client-A/client-a-main-site] feat: add styles for ContentImage with responsive adjustments (31be78d7)
 - [Client-A/client-a-main-site] feat: enhance ProgressBar with responsive styling and add index/len (11141bc0)
 - [Client-A/client-a-main-site] feat: implement scroll stop for blog skyscraper banner TASK-14889 (d5cb56ba)
+- [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (134ca22e)
