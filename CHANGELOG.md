@@ -622,3 +622,4 @@
 - [Client-A/client-a-main-site] feat: add blog articles section to Resource Hub TASK-15293 (0619c1e4)
 - [Client-A/client-a-main-site] feat: apply new design to video page TASK-14263 (c25df3bd)
 - [Client-A/client-a-main-site] feat: apply new design to video page TASK-14263 (05e27f0a)
+- [Client-A/client-a-main-site] feat: add removing of solar coupon logic on cart TASK-15001 (a2301a80)
