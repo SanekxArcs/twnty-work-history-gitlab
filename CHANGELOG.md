@@ -620,3 +620,4 @@
 - [Client-A/client-a-main-site] feat: enhance AccordionWithImageSection with image handling and new (b6a91f47)
 - [Client-A/client-a-main-site] feat: add blog articles section to Resource Hub TASK-15293 (2be444b2)
 - [Client-A/client-a-main-site] feat: add blog articles section to Resource Hub TASK-15293 (0619c1e4)
+- [Client-A/client-a-main-site] feat: apply new design to video page TASK-14263 (c25df3bd)
