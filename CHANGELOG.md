@@ -625,3 +625,4 @@
 - [Client-A/client-a-main-site] feat: add removing of solar coupon logic on cart TASK-15001 (a2301a80)
 - [Client-A/client-a-main-site] feat: add removing of solar coupon logic on cart TASK-15001 (fa141ba1)
 - [Client-A/client-a-main-site] feat: add removing of solar coupon logic on cart TASK-15001 (10a8bfe3)
+- [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (b12a086e)
