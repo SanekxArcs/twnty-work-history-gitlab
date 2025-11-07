@@ -627,3 +627,4 @@
 - [Client-A/client-a-main-site] feat: add removing of solar coupon logic on cart TASK-15001 (10a8bfe3)
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (b12a086e)
 - [Client-A/client-a-main-site] Merge branch 'develop' of gitlab.agency.de:agency/Client-A-v2/p (05117eed)
+- [Client-A/client-a-main-site] Merge branch 'feature/assembly_home_pageTASK-15164' of gitlab.agency (7d00607e)
