@@ -636,3 +636,4 @@
 - [Client-A/client-a-main-site] fix: adjust slider popup on product page TASK-14046 (072707cc)
 - [Client-A/client-a-main-site] feat: add blog articles section to Resource Hub TASK-15293 (bbf58205)
 - [Client-A/client-a-main-site] refactor: remove code for scheduled update TASK-15217 (7af3a679)
+- [Client-A/client-a-main-site] feat: add blog articles section to Resource Hub TASK-15293 (88544d29)
