@@ -632,3 +632,4 @@
 - [Client-A/client-a-main-site] feat: add formula component with operator and operand handling (162e0e5c)
 - [Client-A/client-a-main-site] feat: add formula component with operator and operand handling (252620e2)
 - [Client-A/client-a-main-site] fix: change AnimatePresence mode from "wait" to "sync" (57f098c7)
+- [Client-A/client-a-main-site] feat: apply new design to video page TASK-14263 (911aaa9c)
