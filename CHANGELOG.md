@@ -634,3 +634,4 @@
 - [Client-A/client-a-main-site] fix: change AnimatePresence mode from "wait" to "sync" (57f098c7)
 - [Client-A/client-a-main-site] feat: apply new design to video page TASK-14263 (911aaa9c)
 - [Client-A/client-a-main-site] fix: adjust slider popup on product page TASK-14046 (072707cc)
+- [Client-A/client-a-main-site] feat: add blog articles section to Resource Hub TASK-15293 (bbf58205)
