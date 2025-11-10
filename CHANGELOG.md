@@ -640,3 +640,4 @@
 - [Client-A/client-a-main-site] revert: remove code for scheduled update TASK-15217 (561ee42a)
 - [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (5383bc53)
 - [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (7b54c1d4)
+- [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (b9dc6e40)
