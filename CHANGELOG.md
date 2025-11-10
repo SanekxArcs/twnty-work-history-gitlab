@@ -639,3 +639,4 @@
 - [Client-A/client-a-main-site] feat: add blog articles section to Resource Hub TASK-15293 (88544d29)
 - [Client-A/client-a-main-site] revert: remove code for scheduled update TASK-15217 (561ee42a)
 - [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (5383bc53)
+- [Client-A/client-a-main-site] feat: set max-height, enable scroll, and standardize size TASK-14120 (7b54c1d4)
