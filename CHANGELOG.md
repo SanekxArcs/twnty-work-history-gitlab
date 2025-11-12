@@ -648,3 +648,4 @@
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (a538cd8f)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (b3272891)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (c5632239)
+- [Client-A/client-a-main-site] feat: add blog articles section to Resource Hub TASK-15293 (0fbb1a1b)
