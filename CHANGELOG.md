@@ -652,3 +652,4 @@
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (ad626828)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (3f504ad6)
 - [Client-A/client-a-main-site] feat: add black friday product badge TASK-15366 (f7dc1988)
+- [Client-A/client-a-main-site] fix: adjust Hero component responsiveness - set max-height 90rem #W (b8dc9906)
