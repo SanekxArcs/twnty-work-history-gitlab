@@ -650,3 +650,4 @@
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (c5632239)
 - [Client-A/client-a-main-site] feat: add blog articles section to Resource Hub TASK-15293 (0fbb1a1b)
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (ad626828)
+- [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (3f504ad6)
