@@ -654,3 +654,4 @@
 - [Client-A/client-a-main-site] feat: add black friday product badge TASK-15366 (f7dc1988)
 - [Client-A/client-a-main-site] fix: adjust Hero component responsiveness - set max-height 90rem #W (b8dc9906)
 - [Client-A/client-a-main-site] feat: add black friday product badge TASK-15366 (f1f9add1)
+- [Client-A/client-a-main-site] feat: add black friday product badge TASK-15366 (fd369fba)
