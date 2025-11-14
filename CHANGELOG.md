@@ -657,3 +657,4 @@
 - [Client-A/client-a-main-site] feat: add black friday product badge TASK-15366 (fd369fba)
 - [Client-A/client-a-configurator] feat: implement ID2.2 Black Friday image overlay and badge TASK-15365 (d98a9dac)
 - [Client-A/client-a-configurator] feat: implement ID2.2 Black Friday image overlay and badge TASK-15365 (9fb14ac8)
+- [Client-A/client-a-configurator] feat: implement ID2.2 Black Friday image overlay and badge TASK-15365 (41da32da)
