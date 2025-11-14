@@ -659,3 +659,4 @@
 - [Client-A/client-a-configurator] feat: implement ID2.2 Black Friday image overlay and badge TASK-15365 (9fb14ac8)
 - [Client-A/client-a-configurator] feat: implement ID2.2 Black Friday image overlay and badge TASK-15365 (41da32da)
 - [Client-A/client-a-configurator] feat: implement ID2.2 Black Friday image overlay and badge TASK-15365 (325492fb)
+- [Client-A/client-a-main-site] fix: adjust Hero component responsiveness - set max-height 90rem #W (44f0f0de)
