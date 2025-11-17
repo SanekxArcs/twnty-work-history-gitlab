@@ -663,3 +663,4 @@
 - [Client-A/client-a-main-site] fix: adjust Hero component responsiveness - set max-height 90rem #W (260ccddc)
 - [Client-A/client-a-main-site] feat: update dropdowns, inputs, and buttons atoms TASK-15363 (c433622e)
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (da65cc93)
+- [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (4d3240f7)
