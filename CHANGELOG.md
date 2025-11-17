@@ -667,3 +667,4 @@
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (b40097d3)
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (5d03c8a9)
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (67af4a4c)
+- [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (26f58b6a)
