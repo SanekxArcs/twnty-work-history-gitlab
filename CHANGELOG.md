@@ -669,3 +669,4 @@
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (67af4a4c)
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (26f58b6a)
 - [Client-A/client-a-main-site] feat: update dropdowns, inputs, and buttons atoms TASK-15363 (cd78d5b3)
+- [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (43ec7a6e)
