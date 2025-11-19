@@ -673,3 +673,4 @@
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (6f269889)
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (16e7d7b3)
 - [Client-A/client-a-main-site] fix: resolve video popup display and extra element issues TASK-15433 (b47cad32)
+- [Client-A/client-a-main-site] fix: resolve video popup display and extra element issues TASK-15433 (bcd3a8ee)
