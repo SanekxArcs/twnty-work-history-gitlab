@@ -675,3 +675,4 @@
 - [Client-A/client-a-main-site] fix: resolve video popup display and extra element issues TASK-15433 (b47cad32)
 - [Client-A/client-a-main-site] fix: resolve video popup display and extra element issues TASK-15433 (bcd3a8ee)
 - [Client-A/client-a-main-site] fix: adjust Hero component responsiveness - set max-height 90rem #W (9928b0b8)
+- [Client-A/client-a-main-site] feat: update dropdowns, inputs, and buttons atoms TASK-15363 (a8c846a8)
