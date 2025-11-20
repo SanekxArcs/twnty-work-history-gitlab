@@ -679,3 +679,4 @@
 - [Client-A/client-a-main-site] feat: schedule newsletter popup content switch-back to previous con (3a3a82eb)
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (4b0462f3)
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (a2f83c29)
+- [Client-A/client-a-configurator] feat: implement ID2.2 Black Friday image overlay and badge TASK-15365 (8bef840f)
