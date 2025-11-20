@@ -678,3 +678,4 @@
 - [Client-A/client-a-main-site] feat: update dropdowns, inputs, and buttons atoms TASK-15363 (a8c846a8)
 - [Client-A/client-a-main-site] feat: schedule newsletter popup content switch-back to previous con (3a3a82eb)
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (4b0462f3)
+- [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (a2f83c29)
