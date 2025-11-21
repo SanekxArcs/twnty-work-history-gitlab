@@ -687,3 +687,4 @@
 - [Client-A/client-a-main-site] feat: update dropdowns, inputs, and buttons atoms TASK-15363 (050fb7ca)
 - [Client-A/client-a-configurator] feat: implement ID2.2 Black Friday image overlay and badge TASK-15365 (02d1eb17)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (ac04ac83)
+- [Client-A/client-a-main-site] Merge branch 'feature/orbit_card_request_TASK-14907' into 'develop' (4888966c)
