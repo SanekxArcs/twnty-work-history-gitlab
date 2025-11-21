@@ -682,3 +682,4 @@
 - [Client-A/client-a-configurator] feat: implement ID2.2 Black Friday image overlay and badge TASK-15365 (8bef840f)
 - [Client-A/client-a-main-site] feat: update dropdowns, inputs, and buttons atoms TASK-15363 (74adbdf6)
 - [Client-A/client-a-main-site] feat: schedule newsletter popup content switch-back to previous con (c7ce58a2)
+- [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (dc25d3de)
