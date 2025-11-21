@@ -690,3 +690,4 @@
 - [Client-A/client-a-main-site] Merge branch 'feature/orbit_card_request_TASK-14907' into 'develop' (4888966c)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (6781848d)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (406a65cb)
+- [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (55e1ba1a)
