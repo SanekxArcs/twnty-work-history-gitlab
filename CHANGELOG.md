@@ -693,3 +693,4 @@
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (55e1ba1a)
 - [Client-A/client-a-main-site] feat: update dropdowns, inputs, and buttons atoms TASK-15363 (d79eb42a)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (1346041b)
+- [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (59643c8d)
