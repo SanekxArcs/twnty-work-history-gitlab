@@ -703,3 +703,4 @@
 - [Client-A/client-a-configurator] feat: implement ID2.2 Black Friday image overlay and badge TASK-15365 (ff6a718e)
 - [Client-A/client-a-configurator] feat: implement ID2.2 Black Friday image overlay and badge TASK-15365 (2df85f4e)
 - [Client-A/client-a-main-site] feat: update dropdowns, inputs, and buttons atoms TASK-15363 (41e4f735)
+- [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (1f555f9f)
