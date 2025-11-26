@@ -705,3 +705,4 @@
 - [Client-A/client-a-main-site] feat: update dropdowns, inputs, and buttons atoms TASK-15363 (41e4f735)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (1f555f9f)
 - [Client-A/client-a-main-site] feat: schedule newsletter popup content switch-back to previous con (91e49902)
+- [Client-A/client-a-main-site] feat: schedule newsletter popup content switch-back to previous con (7a990fef)
