@@ -713,3 +713,4 @@
 - [Client-A/client-a-configurator] feat: implement ID2.2 Black Friday image overlay and badge TASK-15365 (f7543f2c)
 - [Client-A/client-a-main-site] feat: update dropdowns, inputs, and buttons atoms TASK-15363 (f52ea4e4)
 - [Client-A/client-a-main-site] feat: update dropdowns, inputs, and buttons atoms TASK-15363 (3787f6c0)
+- [Client-A/client-a-main-site] feat: make style adjustments on balkonkraftwerk page TASK-14776 (f3f969a5)
