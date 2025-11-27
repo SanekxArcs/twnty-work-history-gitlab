@@ -711,3 +711,4 @@
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (d5f30e18)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (a81fa7f9)
 - [Client-A/client-a-configurator] feat: implement ID2.2 Black Friday image overlay and badge TASK-15365 (f7543f2c)
+- [Client-A/client-a-main-site] feat: update dropdowns, inputs, and buttons atoms TASK-15363 (f52ea4e4)
