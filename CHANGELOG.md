@@ -709,3 +709,4 @@
 - [Client-A/client-a-main-site] feat: schedule newsletter popup content switch-back to previous con (efcf3285)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (db5529d9)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (d5f30e18)
+- [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (a81fa7f9)
