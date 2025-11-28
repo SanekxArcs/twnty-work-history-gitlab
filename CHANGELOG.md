@@ -719,3 +719,4 @@
 - [Client-A/client-a-main-site] feat: make style adjustments on balkonkraftwerk page TASK-14776 (44a32181)
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (c43308fa)
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (4ab47c90)
+- [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (61a46688)
