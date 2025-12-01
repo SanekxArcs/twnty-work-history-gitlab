@@ -726,3 +726,4 @@
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (e2733377)
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (9a73f70f)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (9184aa25)
+- [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (62ac6300)
