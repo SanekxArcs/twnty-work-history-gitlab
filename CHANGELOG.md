@@ -728,3 +728,4 @@
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (9184aa25)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (62ac6300)
 - [Client-E/app] feat: add Neue Haas Display font and configure Tailwind CSS (21213c66)
+- [Client-E/app] fix: update HTML language attribute and improve meta tags for SEO (6460eba9)
