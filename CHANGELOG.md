@@ -731,3 +731,4 @@
 - [Client-E/app] fix: update HTML language attribute and improve meta tags for SEO (6460eba9)
 - [Client-E/app] feat: enhance interactive points configuration with responsive brea (14313112)
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (965a0c28)
+- [Client-A/client-a-main-site] fix: ensure consistent product card sizes TASK-12937 (7163a69c)
