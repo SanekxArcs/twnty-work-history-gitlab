@@ -732,3 +732,4 @@
 - [Client-E/app] feat: enhance interactive points configuration with responsive brea (14313112)
 - [Client-A/client-a-main-site] feat: add 'Deine Vorname' field to newsletter popup TASK-15362 (965a0c28)
 - [Client-A/client-a-main-site] fix: ensure consistent product card sizes TASK-12937 (7163a69c)
+- [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (87d0c646)
