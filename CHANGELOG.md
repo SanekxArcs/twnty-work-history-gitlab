@@ -734,3 +734,4 @@
 - [Client-A/client-a-main-site] fix: ensure consistent product card sizes TASK-12937 (7163a69c)
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (87d0c646)
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (af7276ad)
+- [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (7823fcb5)
