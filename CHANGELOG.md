@@ -736,3 +736,4 @@
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (af7276ad)
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (7823fcb5)
 - [Client-E/app] Merge branch 'fix--delete-a-test-section' into 'develop' (59397121)
+- [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (62d7e714)
