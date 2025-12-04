@@ -742,3 +742,4 @@
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (283d1363)
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (2d1e9779)
 - [Client-E/app] feat: add motion animations and interactive points to hero section (0786f02e)
+- [Client-E/app] Merge branch 'feature/dynamic_hero_869b48qfd' into 'develop' (8cdd129c)
