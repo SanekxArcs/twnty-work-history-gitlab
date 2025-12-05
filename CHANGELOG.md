@@ -745,3 +745,4 @@
 - [Client-E/app] Merge branch 'feature/dynamic_hero_869b48qfd' into 'develop' (8cdd129c)
 - [Client-E/app] Merge branch 'develop' into 'main' (16f9cfd3)
 - [Client-E/app] Merge branch 'fix/height-of-section' into 'develop' (f13d09df)
+- [Client-E/app] Merge branch 'develop' into 'main' (dde8ea07)
