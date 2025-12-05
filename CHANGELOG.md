@@ -748,3 +748,4 @@
 - [Client-E/app] Merge branch 'develop' into 'main' (dde8ea07)
 - [Client-E/app] Merge branch 'fix/height-of-section' into 'develop' (a220e468)
 - [Client-E/app] Merge branch 'develop' into 'main' (a343bef7)
+- [Client-A/client-a-main-site] feat: update tailwind CSS to v4 and migrate config #869b9g3zd (16364901)
