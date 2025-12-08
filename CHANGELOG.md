@@ -754,3 +754,4 @@
 - [Client-A/client-a-main-site] fix: resolve code review comments for top menu navigation #wdev-15069 (454a989f)
 - [Client-C/client-c-web] feat: Update Tailwind CSS to v4+ and migrate config #869b9g3zd (8c02f322)
 - [Client-C/client-c-web] feat: Update Tailwind CSS to v4+ and migrate config #869b9g3zd (36cf4540)
+- [Client-A/client-a-main-site] feat: update tailwind CSS to v4 and migrate config #869b9g3zd (50e55610)
