@@ -770,3 +770,4 @@
 - [Client-C/client-c-web] feat: implement top navigation #869ba6a5t (e0735cf6)
 - [Client-C/client-c-web] feat: implement top navigation #869ba6a5t (332ff79a)
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (8126d5f4)
+- [Client-A/client-a-main-site] fix: ensure consistent product card sizes TASK-12937 (fad8841f)
