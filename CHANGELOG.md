@@ -772,3 +772,4 @@
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (8126d5f4)
 - [Client-A/client-a-main-site] fix: ensure consistent product card sizes TASK-12937 (fad8841f)
 - [Client-A/client-a-main-site] feat: swap 'Blog' and 'Orbit App' in main navigation TASK-15564 (af722f1c)
+- [Client-A/client-a-main-site] feat: swap 'Blog' and 'Orbit App' in main navigation TASK-15564 (24a85403)
