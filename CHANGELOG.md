@@ -782,3 +782,4 @@
 - [Client-D/client-d-webshop] feat: add S2400 expansion battery #869bbf831 (09cb50dc)
 - [Client-D/client-d-webshop] feat: add S2400 expansion battery #869bbf831 (78d3afb5)
 - [Client-D/client-d-webshop] feat: add S2400 expansion battery #869bbf831 (487a7110)
+- [Client-D/client-d-webshop] feat: add S2400 expansion battery #869bbf831 (f325fd5d)
