@@ -776,3 +776,4 @@
 - [Client-C/client-c-web] feat: implement global banner component #869bak0dg (94f5d4d8)
 - [Client-A/client-a-main-site] feat: swap 'Blog' and 'Orbit App' in main navigation TASK-15564 (546dc175)
 - [Client-D/client-d-webshop] feat: add S2400 expansion battery #869bbf831 (01d8dd09)
+- [Client-D/client-d-webshop] feat: add S2400 expansion battery #869bbf831 (d8913aa2)
