@@ -784,3 +784,4 @@
 - [Client-D/client-d-webshop] feat: add S2400 expansion battery #869bbf831 (487a7110)
 - [Client-D/client-d-webshop] feat: add S2400 expansion battery #869bbf831 (f325fd5d)
 - [Client-D/client-d-webshop] feat: add S2400 expansion battery #869bbf831 (89334ffd)
+- [Client-D/client-d-webshop] fix: update development script to use nvm for Node version management (4140c65b)
