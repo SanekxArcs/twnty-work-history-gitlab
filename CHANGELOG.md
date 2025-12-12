@@ -778,3 +778,4 @@
 - [Client-D/client-d-webshop] feat: add S2400 expansion battery #869bbf831 (01d8dd09)
 - [Client-D/client-d-webshop] feat: add S2400 expansion battery #869bbf831 (d8913aa2)
 - [Client-A/client-a-main-site] feat: swap 'Blog' and 'Orbit App' in main navigation TASK-15564 (2efdf620)
+- [Client-C/client-c-web] feat: implement tech details section #869bajv8q (8bd39c31)
