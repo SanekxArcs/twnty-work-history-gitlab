@@ -788,3 +788,4 @@
 - [Client-D/client-d-webshop] fix: update development script to use nvm for Node version management (3395a2ec)
 - [Client-D/client-d-webshop] fix: update development script to use nvm for Node version management (d286fd70)
 - [Client-C/client-c-web] feat: implement faq sections #869bcp6x3 (93909534)
+- [Client-C/client-c-web] feat: add LinkOrButton component for flexible link/button rendering (d13f56af)
