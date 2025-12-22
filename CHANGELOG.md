@@ -790,3 +790,4 @@
 - [Client-C/client-c-web] feat: implement faq sections #869bcp6x3 (93909534)
 - [Client-C/client-c-web] feat: add LinkOrButton component for flexible link/button rendering (d13f56af)
 - [Client-C/client-c-web] feat: add LinkOrButton component for flexible link/button rendering (2b94c795)
+- [Client-C/client-c-web] feat: add LinkOrButton component for flexible link/button rendering (3f6acda9)
