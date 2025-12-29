@@ -792,3 +792,4 @@
 - [Client-C/client-c-web] feat: add LinkOrButton component for flexible link/button rendering (2b94c795)
 - [Client-C/client-c-web] feat: add LinkOrButton component for flexible link/button rendering (3f6acda9)
 - [Client-C/client-c-web] feat: update global styles and improve BentoGrid components (dd670efc)
+- [Client-C/client-c-web] feat: update color palette and improve component styles (fb6fe0f9)
