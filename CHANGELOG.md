@@ -795,3 +795,4 @@
 - [Client-C/client-c-web] feat: update color palette and improve component styles (fb6fe0f9)
 - [Client-D/client-d-webshop] feat: adjust components to work with new layout#869a5ueqn (9547f897)
 - [Client-D/client-d-webshop] feat: adjust components to work with new layout#869a5ueqn (f28e6d84)
+- [Client-D/client-d-webshop] feat: adjust components to work with new layout#869a5ueqn (80a548b4)
