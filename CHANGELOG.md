@@ -800,3 +800,4 @@
 - [Client-D/client-d-webshop] feat: adjust components to work with new layout#869a5ueqn (ee99f843)
 - [Client-D/client-d-webshop] feat: adjust components to work with new layout#869a5ueqn (677c98cb)
 - [Client-D/client-d-webshop] feat: adjust components to work with new layout#869a5ueqn (0dfaff06)
+- [Client-D/client-d-webshop] feat: implement product category page (desktop) #869bdkec8 (25269e4b)
