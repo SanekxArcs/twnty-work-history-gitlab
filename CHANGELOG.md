@@ -804,3 +804,4 @@
 - [Client-D/client-d-webshop] feat: implement product category page (desktop) #869bdkec8 (9cfd6d60)
 - [Client-D/client-d-webshop] feat: implement product category page (desktop) #869bdkec8 (7c216e81)
 - [Client-D/client-d-webshop] feat: implement product category page (desktop) #869bdkec8 (57662301)
+- [Client-D/client-d-webshop] feat: implement product category page (desktop) #869bdkec8 (1ae40b56)
