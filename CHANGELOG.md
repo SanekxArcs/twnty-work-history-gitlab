@@ -806,3 +806,4 @@
 - [Client-D/client-d-webshop] feat: implement product category page (desktop) #869bdkec8 (57662301)
 - [Client-D/client-d-webshop] feat: implement product category page (desktop) #869bdkec8 (1ae40b56)
 - [Client-D/client-d-webshop] feat: implement product quantity management, update styles across c (849e6b23)
+- [Client-C/client-c-web] Merge branch 'feature/init_project#869b9gf24' into 'feature/payment (59298813)
