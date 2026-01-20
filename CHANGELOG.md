@@ -809,3 +809,4 @@
 - [Client-C/client-c-web] Merge branch 'feature/init_project#869b9gf24' into 'feature/payment (59298813)
 - [Client-C/client-c-web] feat: cart section #869bdkec8 (ea1dec45)
 - [Client-C/client-c-web] feat: cart section #869bdkec8 (fca62621)
+- [Client-D/client-d-webshop] fix: enhance hero section (35879ed5)
