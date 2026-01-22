@@ -811,3 +811,4 @@
 - [Client-C/client-c-web] feat: cart section #869bdkec8 (fca62621)
 - [Client-D/client-d-webshop] fix: enhance hero section (35879ed5)
 - [Client-D/client-d-webshop] fix: improve header component functionality and accessibility (72ca702e)
+- [Client-D/client-d-webshop] fix: enhance header (55dd6d52)
