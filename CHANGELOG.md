@@ -812,3 +812,4 @@
 - [Client-D/client-d-webshop] fix: enhance hero section (35879ed5)
 - [Client-D/client-d-webshop] fix: improve header component functionality and accessibility (72ca702e)
 - [Client-D/client-d-webshop] fix: enhance header (55dd6d52)
+- [Client-A/client-a-main-site] feat: add success state for lead gen form popup TASK-15621 (ef9cbfae)
