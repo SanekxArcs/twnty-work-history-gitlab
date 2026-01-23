@@ -815,3 +815,4 @@
 - [Client-A/client-a-main-site] feat: add success state for lead gen form popup TASK-15621 (ef9cbfae)
 - [Client-D/client-d-webshop] fix: enhance header (9905c8b0)
 - [Client-E/app] Merge branch 'fix--adjust-point-text' into 'develop' (dca6847b)
+- [Client-E/app] Merge branch 'develop' into 'main' (1d01beba)
