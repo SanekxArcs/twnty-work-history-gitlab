@@ -816,3 +816,4 @@
 - [Client-D/client-d-webshop] fix: enhance header (9905c8b0)
 - [Client-E/app] Merge branch 'fix--adjust-point-text' into 'develop' (dca6847b)
 - [Client-E/app] Merge branch 'develop' into 'main' (1d01beba)
+- [Client-A/client-a-main-site] feat: implement tabs section switch component TASK-15766 (ba56cf23)
