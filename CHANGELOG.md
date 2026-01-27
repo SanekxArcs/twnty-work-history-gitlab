@@ -821,3 +821,4 @@
 - [Client-C/client-c-web] feat: refactor Button components, fix bugs (31eddb29)
 - [Client-C/client-c-web] feat: refactor Button components, fix bugs (70ffd2be)
 - [Client-A/client-a-main-site] feat: implement tabs section switch component TASK-15766 (47df882d)
+- [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (fe026c62)
