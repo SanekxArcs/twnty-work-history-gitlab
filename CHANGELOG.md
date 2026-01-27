@@ -820,3 +820,4 @@
 - [Client-A/client-a-main-site] feat: implement tabs section switch component TASK-15766 (0f2f6b61)
 - [Client-C/client-c-web] feat: refactor Button components, fix bugs (31eddb29)
 - [Client-C/client-c-web] feat: refactor Button components, fix bugs (70ffd2be)
+- [Client-A/client-a-main-site] feat: implement tabs section switch component TASK-15766 (47df882d)
