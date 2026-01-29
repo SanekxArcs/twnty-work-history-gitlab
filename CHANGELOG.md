@@ -824,3 +824,4 @@
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (fe026c62)
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (45a832e7)
 - [Client-A/client-a-main-site] feat: implement tabs section switch component TASK-15766 (60673456)
+- [Client-A/client-a-main-site] feat: implement tabs section switch component TASK-15766 (ff2d9d51)
