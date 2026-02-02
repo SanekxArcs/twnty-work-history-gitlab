@@ -829,3 +829,4 @@
 - [Client-A/client-a-main-site] feat: implement tabs section switch component TASK-15766 (7ee017c2)
 - [Client-A/client-a-main-site] feat: implement tabs section switch component TASK-15766 (18048e96)
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (d8015b7b)
+- [Client-D/client-d-webshop] feat: add balkonkraftwerk duo pdp with pricing and shipping info 86 (6e413496)
