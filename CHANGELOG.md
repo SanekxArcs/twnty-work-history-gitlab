@@ -831,3 +831,4 @@
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (d8015b7b)
 - [Client-D/client-d-webshop] feat: add balkonkraftwerk duo pdp with pricing and shipping info 86 (6e413496)
 - [Client-D/client-d-webshop] feat: add balkonkraftwerk duo pdp with pricing and shipping info 86 (f44667e4)
+- [Client-D/client-d-webshop] feat: code-review fixes (8c24edf3)
