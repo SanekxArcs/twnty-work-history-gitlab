@@ -833,3 +833,4 @@
 - [Client-D/client-d-webshop] feat: add balkonkraftwerk duo pdp with pricing and shipping info 86 (f44667e4)
 - [Client-D/client-d-webshop] feat: code-review fixes (8c24edf3)
 - [Client-D/client-d-webshop] feat: exclude radio selection from B2B form and update recipient em (07417d61)
+- [Client-D/client-d-webshop] feat: exclude radio selection from B2B form and update recipient em (5cf5f7f9)
