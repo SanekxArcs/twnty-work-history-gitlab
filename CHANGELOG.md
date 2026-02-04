@@ -834,3 +834,4 @@
 - [Client-D/client-d-webshop] feat: code-review fixes (8c24edf3)
 - [Client-D/client-d-webshop] feat: exclude radio selection from B2B form and update recipient em (07417d61)
 - [Client-D/client-d-webshop] feat: exclude radio selection from B2B form and update recipient em (5cf5f7f9)
+- [Client-D/client-d-webshop] Merge branch 'feature/balkonkraftwerk-duo-pdp_869a5ua2x' into 'stag (60715be0)
