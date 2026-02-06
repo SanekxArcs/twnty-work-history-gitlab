@@ -839,3 +839,4 @@
 - [Client-D/client-d-webshop] feat: exclude radio selection from B2B form and update recipient em (c02e644f)
 - [Client-E/app] feat: add connected points repulsion configuration for organic netw (762b8578)
 - [Client-A/client-a-wp-site] feat: update signature script TASK-15867 (3d2e0fe8)
+- [Client-A/client-a-wp-site] feat: update signature script TASK-15867 (8ce7d7eb)
