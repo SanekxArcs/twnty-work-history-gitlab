@@ -837,3 +837,4 @@
 - [Client-D/client-d-webshop] Merge branch 'feature/balkonkraftwerk-duo-pdp_869a5ua2x' into 'stag (60715be0)
 - [Client-D/client-d-webshop] feat: exclude radio selection from B2B form and update recipient em (c9f37b11)
 - [Client-D/client-d-webshop] feat: exclude radio selection from B2B form and update recipient em (c02e644f)
+- [Client-E/app] feat: add connected points repulsion configuration for organic netw (762b8578)
