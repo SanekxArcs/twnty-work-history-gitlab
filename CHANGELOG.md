@@ -849,3 +849,4 @@
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (a4cf0075)
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (172109b3)
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (369a399b)
+- [Client-A/client-a-main-site] fix: make card elements dynamic in ID2.2 Bento grid TASK-14891 (8cbbbbcd)
