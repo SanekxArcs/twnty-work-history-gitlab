@@ -847,3 +847,4 @@
 - [Client-A/client-a-wp-site] feat: update signature script TASK-15867 (3ab3f166)
 - [Client-A/client-a-wp-site] feat: update signature script TASK-15867 (7b04039f)
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (a4cf0075)
+- [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (172109b3)
