@@ -859,3 +859,4 @@
 - [Client-B/client-b-main-site] feat: implement core UI components TASK-1334 (672e68aa)
 - [Client-B/client-b-main-site] feat: implement core UI components TASK-1334 (f343e533)
 - [Client-B/client-b-main-site] feat: implement core UI components TASK-1334 (aaad3b35)
+- [Client-B/client-b-main-site] feat: add blue image rays content block component TASK-1316 (00a1a92b)
