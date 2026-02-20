@@ -863,3 +863,4 @@
 - [Client-B/client-b-main-site] feat: add blue image rays content block component TASK-1316 (4e39d762)
 - [Client-B/client-b-main-site] feat: add blue image rays content block component TASK-1316 (30bcd480)
 - [Client-B/client-b-main-site] feat: add blue image rays content block component TASK-1316 (f3a02040)
+- [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (c4e754c6)
