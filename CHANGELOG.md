@@ -866,3 +866,4 @@
 - [Client-A/client-a-main-site] fix: adjust cituro booking form calendar container height TASK-14262 (c4e754c6)
 - [Client-B/client-b-main-site] feat: add blue image rays content block component TASK-1316 (cecdc4df)
 - [Client-B/client-b-main-site] feat: add blue image rays content block component TASK-1316 (545e62c4)
+- [Client-A/client-a-main-site] feat: add consors eFinancing content promotion updates and badge WD (e59a7c27)
