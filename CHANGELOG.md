@@ -871,3 +871,4 @@
 - [Client-A/client-a-main-site] feat: add consors eFinancing content promotion updates and badge WD (e0cd1e32)
 - [Client-A/client-a-main-site] feat: add consors eFinancing content promotion updates and badge WD (8efe1022)
 - [Client-A/client-a-main-site] feat: add consors eFinancing content promotion updates and badge WD (b787c26e)
+- [Client-B/client-b-main-site] feat: build ID8 contact page using design system components TASK-1331 (4950c197)
