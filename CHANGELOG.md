@@ -876,3 +876,4 @@
 - [Client-B/client-b-main-site] feat: build ID5 research page TASK-1328 (48336fe9)
 - [Client-B/client-b-main-site] feat: build legal pages and 404 page TASK-1332 (f344c3f9)
 - [Client-B/client-b-main-site] feat: build legal pages and 404 page TASK-1332 (8d4ef200)
+- [Client-B/client-b-main-site] feat: build legal pages and 404 page TASK-1332 (6975fc18)
