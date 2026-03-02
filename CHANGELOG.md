@@ -874,3 +874,4 @@
 - [Client-B/client-b-main-site] feat: build ID8 contact page using design system components TASK-1331 (4950c197)
 - [Client-A/client-a-main-site] feat: implement shadow masks for hero slider images TASK-15978 (5ede06bc)
 - [Client-B/client-b-main-site] feat: build ID5 research page TASK-1328 (48336fe9)
+- [Client-B/client-b-main-site] feat: build legal pages and 404 page TASK-1332 (f344c3f9)
