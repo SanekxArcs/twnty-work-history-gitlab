@@ -885,3 +885,4 @@
 - [Client-B/client-b-main-site] feat: enhance contact page layout and styling with responsive desig (26f7efbc)
 - [Client-B/client-b-main-site] feat: enhance contact page layout and styling with responsive desig (99caab8e)
 - [Client-A/client-a-main-site] feat: implement shadow masks for hero slider images TASK-15978 (f0292314)
+- [Client-B/client-b-main-site] feat: build blog and single blog pages for Client-B eu redesign TASK (ff59f886)
