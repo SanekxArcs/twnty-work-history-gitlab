@@ -887,3 +887,4 @@
 - [Client-A/client-a-main-site] feat: implement shadow masks for hero slider images TASK-15978 (f0292314)
 - [Client-B/client-b-main-site] feat: build blog and single blog pages for Client-B eu redesign TASK (ff59f886)
 - [Client-B/client-b-main-site] feat: build blog and single blog pages for Client-B eu redesign TASK (17a487c4)
+- [Client-B/client-b-main-site] feat: build blog and single blog pages for Client-B eu redesign TASK (6a32b2c3)
