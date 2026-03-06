@@ -891,3 +891,4 @@
 - [Client-B/client-b-main-site] refactor: improve layout structure in imprint page (3d918bd5)
 - [Client-B/client-b-main-site] feat: build homepage using design system components TASK-1324 (e81f7f17)
 - [Client-B/client-b-main-site] feat: build homepage using design system components TASK-1324 (df631a06)
+- [Client-B/client-b-main-site] feat: build homepage using design system components TASK-1324 (604b62ae)
