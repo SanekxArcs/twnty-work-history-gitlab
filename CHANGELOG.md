@@ -889,3 +889,4 @@
 - [Client-B/client-b-main-site] feat: build blog and single blog pages for Client-B eu redesign TASK (17a487c4)
 - [Client-B/client-b-main-site] feat: build blog and single blog pages for Client-B eu redesign TASK (6a32b2c3)
 - [Client-B/client-b-main-site] refactor: improve layout structure in imprint page (3d918bd5)
+- [Client-B/client-b-main-site] feat: build homepage using design system components TASK-1324 (e81f7f17)
